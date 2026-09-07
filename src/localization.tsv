@@ -1,3 +1,167 @@
+achieve.active_trader.desc	
+achieve.active_trader.name	
+achieve.alchemist.desc	
+achieve.alchemist.name	
+achieve.ancap_courts.desc	
+achieve.ancap_courts.name	
+achieve.annihilation.desc	
+achieve.annihilation.name	
+achieve.bbq.desc	
+achieve.bbq.name	
+achieve.become_death.desc	
+achieve.become_death.name	
+achieve.bleeds_out.desc	
+achieve.bleeds_out.name	
+achieve.blood_signed.desc	
+achieve.blood_signed.name	
+achieve.bluechip_operator.desc	
+achieve.bluechip_operator.name	
+achieve.body_count.desc	
+achieve.body_count.name	
+achieve.bookworm.desc	
+achieve.bookworm.name	
+achieve.burning_cradle.desc	
+achieve.burning_cradle.name	
+achieve.business_cost.desc	
+achieve.business_cost.name	
+achieve.cbeam_glitter.desc	
+achieve.cbeam_glitter.name	
+achieve.choose_life.desc	
+achieve.choose_life.name	
+achieve.clone_nightmare.desc	
+achieve.clone_nightmare.name	
+achieve.conqueror_worm.desc	
+achieve.conqueror_worm.name	
+achieve.cut_losses.desc	
+achieve.cut_losses.name	
+achieve.dead_alive.desc	
+achieve.dead_alive.name	
+achieve.die_canada.desc	
+achieve.die_canada.name	
+achieve.dog_clone.desc	
+achieve.dog_clone.name	
+achieve.expendable_asset.desc	
+achieve.expendable_asset.name	
+achieve.expendables.desc	
+achieve.expendables.name	
+achieve.extermination_quota.desc	
+achieve.extermination_quota.name	
+achieve.failed_success.desc	
+achieve.failed_success.name	
+achieve.fake_news.desc	
+achieve.fake_news.name	
+achieve.filed_expenses.desc	
+achieve.filed_expenses.name	
+achieve.final_form.desc	
+achieve.final_form.name	
+achieve.first_amendment.desc	
+achieve.first_amendment.name	
+achieve.flesh_wound.desc	
+achieve.flesh_wound.name	
+achieve.flies_honey.desc	
+achieve.flies_honey.name	
+achieve.full_circle.desc	
+achieve.full_circle.name	
+achieve.genocide_dividend.desc	
+achieve.genocide_dividend.name	
+achieve.go_deeper.desc	
+achieve.go_deeper.name	
+achieve.hasta_vista.desc	
+achieve.hasta_vista.name	
+achieve.headcase.desc	
+achieve.headcase.name	
+achieve.heaven_map.desc	
+achieve.heaven_map.name	
+achieve.hell_reality.desc	
+achieve.hell_reality.name	
+achieve.hellraiser.desc	
+achieve.hellraiser.name	
+achieve.henry_ford.desc	
+achieve.henry_ford.name	
+achieve.hold_beer.desc	
+achieve.hold_beer.name	
+achieve.homo_famelicus.desc	
+achieve.homo_famelicus.name	
+achieve.impossible_worlds.desc	
+achieve.impossible_worlds.name	
+achieve.industrial_slaughter.desc	
+achieve.industrial_slaughter.name	
+achieve.its_alive.desc	
+achieve.its_alive.name	
+achieve.legend.desc	
+achieve.legend.name	
+achieve.leviathan_falls.desc	
+achieve.leviathan_falls.name	
+achieve.leviathan_wakes.desc	
+achieve.leviathan_wakes.name	
+achieve.market_spoken.desc	
+achieve.market_spoken.name	
+achieve.million_voices.desc	
+achieve.million_voices.name	
+achieve.minimal_state.desc	
+achieve.minimal_state.name	
+achieve.moonshiner.desc	
+achieve.moonshiner.name	
+achieve.museum_piece.desc	
+achieve.museum_piece.name	
+achieve.need_hand.desc	
+achieve.need_hand.name	
+achieve.never_asked.desc	
+achieve.never_asked.name	
+achieve.new_deal.desc	
+achieve.new_deal.name	
+achieve.no_eyes.desc	
+achieve.no_eyes.name	
+achieve.no_staying.desc	
+achieve.no_staying.name	
+achieve.origin_story.desc	
+achieve.origin_story.name	
+achieve.orpheus_return.desc	
+achieve.orpheus_return.name	
+achieve.own_hands.desc	
+achieve.own_hands.name	
+achieve.pacifist.desc	
+achieve.pacifist.name	
+achieve.personnel_depreciation.desc	
+achieve.personnel_depreciation.name	
+achieve.pimped_gun.desc	
+achieve.pimped_gun.name	
+achieve.preferred_contractor.desc	
+achieve.preferred_contractor.name	
+achieve.prima_nocta.desc	
+achieve.prima_nocta.name	
+achieve.red_dawn.desc	
+achieve.red_dawn.name	
+achieve.replaceable_design.desc	
+achieve.replaceable_design.name	
+achieve.retail_investor.desc	
+achieve.retail_investor.name	
+achieve.six_six_six.desc	
+achieve.six_six_six.name	
+achieve.spanish_inquisition.desc	
+achieve.spanish_inquisition.name	
+achieve.spider_kiss.desc	
+achieve.spider_kiss.name	
+achieve.spotless_mind.desc	
+achieve.spotless_mind.name	
+achieve.stonks.desc	
+achieve.stonks.name	
+achieve.theseus_ship.desc	
+achieve.theseus_ship.name	
+achieve.think_about.desc	
+achieve.think_about.name	
+achieve.third_wheel.desc	
+achieve.third_wheel.name	
+achieve.too_big.desc	
+achieve.too_big.name	
+achieve.true_visage.desc	
+achieve.true_visage.name	
+achieve.use_head.desc	
+achieve.use_head.name	
+achieve.wicked_souls.desc	
+achieve.wicked_souls.name	
+achieve.woody_moves.desc	
+achieve.woody_moves.name	
 alliance.Corporation.name	Società minore
 alliance.Corporation.proxyname	Proxy Corp
 alliance.Corporation.subName	Partecipante al mercato
@@ -362,6 +526,7 @@ firemode.stab_1.name	pugnalata precisa
 firemode.stab_2.name	serie di pugnalate
 firemode.stab_3.name	serie di pugnalate
 firemode.stab_power_2.name	serie di pugnalate
+gamekey.Aim.desc	Scopo
 gamekey.Arsenal_DropToTab1.desc	Sposta un oggetto nella stiva 1
 gamekey.Arsenal_DropToTab2.desc	Sposta un oggetto nella stiva 2
 gamekey.Arsenal_DropToTab3.desc	Sposta un oggetto nella stiva 3
@@ -435,6 +600,7 @@ gamekey.Objectives.desc	Gestire la missione
 gamekey.OpenLog.desc	Apri la cartella del registro
 gamekey.PreciseCursorShoot.desc	Attacco con cursore
 gamekey.PrimaryCursorAction.desc	Muoviti / Attacca / Interagisci
+gamekey.RadialMenu.desc	Menù Radiale
 gamekey.Recycle.desc	Avvia il riciclatore
 gamekey.ReloadWeapon.desc	Ricaricare l'arma
 gamekey.SecondaryCursorAction.desc	Alt. Interagisci / Ruota
@@ -451,6 +617,7 @@ gamekey.Starmap.desc	Mappa del sistema aperto
 gamekey.SwapAttackMode.desc	Cambiare la modalità di attacco
 gamekey.SwapMoveMode.desc	Cambia modalità di movimento
 gamekey.SwapWeapon.desc	Cambia arma
+gamekey.SwitchInventory.desc	Passa da un'infrastruttura all'altra
 gamekey.TakeAll.desc	Prendi tutto/Scarica tutto
 gamekey.TradeShuttle.desc	Navetta per il commercio aperto
 gamekey.UI_FastScroll.desc	Scorri più velocemente
@@ -5430,6 +5597,14 @@ monster.mindcontrolled_prisoner_ChurchRevelation_female.desc	La Chiesa si avvale
 monster.mindcontrolled_prisoner_ChurchRevelation_female.name	Accolito
 monster.mindcontrolled_prisoner_ChurchRevelation_male.desc	La Chiesa si avvale attivamente dei novizi negli ambiti di lavoro più difficili. Ció avviene probabilmente grazie all'ausilio di dispositivi speciali che bloccano l'influenza della quasimorfosi.
 monster.mindcontrolled_prisoner_ChurchRevelation_male.name	Accolito
+monster.mindcontrolled_prisoner_Emeraldlight_female.desc	La Congrega impiega attivamente i novizi nei settori di lavoro più difficili. Ciò è reso possibile da dispositivi speciali che bloccano gli effetti della quasimorfosi.
+monster.mindcontrolled_prisoner_Emeraldlight_female.name	Illuminato
+monster.mindcontrolled_prisoner_Emeraldlight_male.desc	La Congrega impiega attivamente i novizi nei settori di lavoro più difficili. Ciò è reso possibile da dispositivi speciali che bloccano gli effetti della quasimorfosi.
+monster.mindcontrolled_prisoner_Emeraldlight_male.name	Illuminato
+monster.mindcontrolled_prisoner_Sunlight_female.desc	La Congrega impiega attivamente i novizi nei settori di lavoro più difficili. Ciò è reso possibile da dispositivi speciali che bloccano gli effetti della quasimorfosi.
+monster.mindcontrolled_prisoner_Sunlight_female.name	Illuminato
+monster.mindcontrolled_prisoner_Sunlight_male.desc	La Congrega impiega attivamente i novizi nei settori di lavoro più difficili. Ciò è reso possibile da dispositivi speciali che bloccano gli effetti della quasimorfosi.
+monster.mindcontrolled_prisoner_Sunlight_male.name	Illuminato
 monster.mindcontrolled_worker_ChurchGannix_female.desc	Il Tempio impiega attivamente i novizi nei lavori più difficili. Ció è probabilmente reso possibile grazie a dispositivi speciali che bloccano l'influenza della quasimorfosi.
 monster.mindcontrolled_worker_ChurchGannix_female.name	Accolito
 monster.mindcontrolled_worker_ChurchGannix_male.desc	Il Tempio impiega attivamente i novizi nei lavori più difficili. Ció è probabilmente reso possibile grazie a dispositivi speciali che bloccano l'influenza della quasimorfosi.
@@ -5776,7 +5951,9 @@ monster.quest_mars_baron.desc	"Nel corso di tutta la sua carriera, Ian Fraser no
 monster.quest_mars_baron.name	Volto di Fuoco
 monster.quest_mars_knight.desc	"Un emissario di Ur, chiamato a svolgere gli incarichi del bramfatura di Marte che guideranno il Sistema Solare verso il nuovo regno di Gagtungr."
 monster.quest_mars_knight.name	Anunnaku
+monster.quest_merc_phantom_female.desc	Una copia digitale della proiezione mentale dell'operatore, che interrompe gli schemi comportamentali delle istanze neurali di Issachar all'interno del suo centro di coscienza allucinatorio.
 monster.quest_merc_phantom_female.name	Proiezione di matrice
+monster.quest_merc_phantom_male.desc	Una copia digitale della proiezione mentale dell'operatore, che interrompe gli schemi comportamentali delle istanze neurali di Issachar all'interno del suo centro di coscienza allucinatorio.
 monster.quest_merc_phantom_male.name	Proiezione di matrice
 monster.quest_merc_phantom.name	Proiezione di matrice
 monster.quest_mercury_force_female.desc	Veterano e comandante di forze militari al servizio di aziende.
@@ -6259,6 +6436,7 @@ perk.energy_shield.name	Scudo energetico
 perk.enhanced_heavy_ammo.name	Artiglieria tascabile
 perk.ethereal_barrier.desc	Conferisce un velo etereo che assorbe %IShieldCapacity% di danni.
 perk.ethereal_barrier.name	Sudario di cenere tremante
+perk.ExperienceGain	+{0} XP
 perk.fear_and_hunger.name	Paura e fame
 perk.field_emitter.desc	Infligge %IMinDamage% (%SDamageType:LocalizeDamageType%) danni entro un raggio di %IRadius% per ogni parte del corpo robotico e impianto installato. Ha una probabilità del %FCyberShockWoundChance:Percent100NoPlus% di infliggere una ferita (%SDamageType:LocalizeDamageType%) all'utente.
 perk.field_emitter.name	Emettitore di campo
@@ -7936,6 +8114,7 @@ story.civ_5b_sacred.briefing	"Le reti informative di RealWare sono piene di segn
 story.civ_5b_sacred.desc	<color=#FFFEC1>Compito:</color> Scortare <color=#FFFEC1>Prometheuths</color> in cima al grattacielo e proteggerlo durante il rituale.
 story.civ_5b_sacred.details	"<color=#FFFEC1>Dettagli:</color> La navetta atterrerà vicino all'ultimo piano dell'<color=#FFFEC1>Intercity Mall</color>. Prometheuths vi aspetterà lì. Insieme, dovrete raggiungere l'ultimo piano, dopodiché inizierà il <color=#FFFEC1>rituale di accensione della fiamma</color>. Siate preparati, <color=#FFFEC1>RealWare</color> traccerà i vostri movimenti e potrebbe individuare Prometheuths. Proteggeranno Intercity utilizzando una tecnologia militare avanzata.<br><br><color=#FFFEC1>Informazioni aggiuntive:</color> Prometheuths sta preparando un rituale per accendere la Fiamma Sacra e sbloccare completamente il potenziale umano."
 story.civ_5b_sacred.dlg.captain_stage2_start	Il settore <color=#FFFEC1>17-A-4</color> è perduto! Nemico nel settore <color=#FFFEC1>21-E-2</color>. Attiva il protocollo <color=#FFFEC1>Lazarus</color>!
+story.civ_5b_sacred.dlg.jane_promesefs_death	Prometeo è morto, quindi l'obiettivo non puó più essere completato senza di lui. Puoi comunque evacuare da questo maledetto centro di comando.
 story.civ_5b_sacred.dlg.jane_stage2_on_reproductor_destroyed	"soldati universali di RealWare sono stati indeboliti. Potrebbero ancora rappresentare una minaccia, ma ora possiamo sconfiggerli. A proposito, ho violato i protocolli di sicurezza dell'ascensore. Dobbiamo sbrigarci."
 story.civ_5b_sacred.dlg.jane_stage2_start	"Secondo i dati che sto ricevendo, <color=#FFFEC1>Lazarus</color> è una nuova tecnologia <color=#FFFEC1>RealWare</color>. Un progetto di soldato universale. Sono praticamente invulnerabili a qualsiasi tipo di danno. Questo risultato si ottiene spruzzando nanorobot nell'atmosfera della stazione. Ho rintracciato la posizione della <color=#FFFEC1>stazione di riproduzione</color> di questi nanorobot. Dobbiamo distruggerla per poter proseguire."
 story.civ_5b_sacred.dlg.jane_stage3_defense_completed	"Notizie... Qualcosa di strano. Dati su morti di massa sulla Luna, Cerere, Giove... Che diavolo sta combinando?!"
@@ -7946,7 +8125,6 @@ story.civ_5b_sacred.dlg.promesefs_space_victory_speech	Io sono qui. Io sono il v
 story.civ_5b_sacred.dlg.promesefs_stage1_lift	Persone. Lampade fragili.
 story.civ_5b_sacred.dlg.promesefs_stage3_defense_half	Sento il fervore di miliardi di pensieri. È tempo che il fuoco di <color=#FFFEC1>Prometheuths</color> arda più luminoso del Sole. È tempo di prendere la fiamma del gavvakh per te!
 story.civ_5b_sacred.dlg.promesefs_stage3_start	"Non devo infrangere il giuramento, proteggetemi a tutti i costi. Accendo la <color=#FFFEC1>Fiamma</color>. Presto, guideró l'umanità nella <color=#FFFEC1>Nuova Via</color>."
-story.civ_5b_sacred.dlg.jane_promesefs_death	Prometeo è morto, quindi l'obiettivo non puó più essere completato senza di lui. Puoi comunque evacuare da questo maledetto centro di comando.
 story.civ_5b_sacred.name	Fiamma Sacra
 story.civ_5b_sacred.objective0	Dobbiamo scortare Prometeo al piano superiore
 story.civ_5b_sacred.objective1	Proteggere Prometeo durante il rituale
@@ -8127,9 +8305,11 @@ story.hiv_2_telegraph.dlg.stage2_hive_SEC_3	L'isolamento locale dell'array di fr
 story.hiv_2_telegraph.dlg.stage2_sbn_SEC_1	"Magnum, le tue azioni sono classificate come un attacco alle fondamenta sistemiche dell'NCE. Fermati finché la situazione puó ancora essere definita come un errore di routing. Ti offriamo l'amnistia completa se ti ritiri."
 story.hiv_2_telegraph.dlg.stage2_sbn_SEC_2	"Mercenario, pensa a quello che stai facendo. Stai privando le persone della possibilità di entrare in comunione con un'esperienza che altrimenti non potrebbero vivere. Non puoi rubare alle persone la gioia dei social media per il bene di un effimero scopo superiore."
 story.hiv_2_telegraph.dlg.stage3_hive_ellie_death	<color=#FFFEC1>Ally Pally</color> è morto. L'integrazione rapida di SBN non è più possibile. Questo risultato è inaccettabile. Operazione fallita.
+story.hiv_2_telegraph.dlg.stage3_hive_ellie_fail_resurrect	La defibrillazione non servirà a nulla. Il cervello di Ally Pally non è più minimamente umano da molto tempo e la sua funzione cardiaca è regolata da meccanismi completamente diversi. È proprio per questo che non avresti dovuto lasciarla morire.
 story.hiv_2_telegraph.dlg.stage3_hive_ellie_seen	Contatto visivo con <color=#FFFEC1>Ally Pally</color> confermato. Deve sopravvivere. Non rispondere all'aggressione con la forza letale.
 story.hiv_2_telegraph.dlg.stage3_hive_roberto_seen	"<color=#FFFEC1>Roberto Millner</color> individuato. Le sue funzioni esecutive sono importanti, ma non uniche. L'eliminazione è consentita."
 story.hiv_2_telegraph.dlg.stage3_hive_win	Siamo connessi. In questo momento vedo attraverso i suoi occhi. Vuoi una piccola dimostrazione?
+story.hiv_2_telegraph.dlg.stage3_jane_ellie_death	Abbiamo ancora una possibilità di salvare l'agente. Se il clone riesce ad arrivare all'ascensore, possiamo estrarlo vivo.<br><br>Questo... Alveare... Non ci danno esattamente obiettivi realistici, vero, capo?
 story.hiv_2_telegraph.dlg.stage3_sbn_ellie_seen	"Un giocattolo nelle mani di forze che non puoi nemmeno immaginare. Per anni ho parlato con la Luna, e lei mi ha risposto. E ora quella luce argentea si dissolverà negli occhi perennemente malati di un clone."
 story.hiv_2_telegraph.dlg.stage3_sbn_roberto_death	Non hai nemmeno idea di chi hai ucciso. L'Araldo è morto. Ora sono l'unica voce rimasta in onda.
 story.hiv_2_telegraph.dlg.stage3_sbn_win	"L'evacuazione dell'agente è autorizzata. Ottimo lavoro, Magnum."
@@ -8352,11 +8532,11 @@ story.rwa_5b_carnage.dlg.stage1_urparp_greeting	"Non lottare. Ti ho già in pugn
 story.rwa_5b_carnage.dlg.stage2_jane_all_terminals	"Ecco. La serratura è sparita. L'ascensore per il terzo piano è aperto: puoi scendere nel <color=#FFFEC1>Santuario AnCom</color>. Aspetta... Ora che la barriera morfoprotettiva si è spostata, stiamo rilevando di nuovo una quasimorfosi in superficie. Non so cosa significhi. Urparp potrebbe provare a inviare altri rinforzi."
 story.rwa_5b_carnage.dlg.stage2_jane_five_kills	"Ho ottenuto le planimetrie del bunker. Ricordate quei dati segreti dell'AnCom su Phobos? A quanto pare, con un po' di impegno, si potevano estrarre le chiavi di sistema. In breve, secondo la planimetria del complesso, l'ascensore per il terzo piano è bloccato da uno scudo morfoprotettivo. Per spostarlo e aprire il passaggio verso il basso, dovrete trovare e attivare cinque blocchi terminali a questo livello. Cercate i posti di controllo distribuiti. Senza di essi, l'ascensore non si muoverà."
 story.rwa_5b_carnage.dlg.stage2_jane_terminal_seen	"Vedo che hai trovato uno degli interruttori. Ce ne sono cinque a questo livello. Ognuno di essi deve essere azionato, altrimenti l'ascensore per scendere rimarrà bloccato. Sembra che <color=#FFFEC1>AnCom</color> volesse assicurarsi che solo coloro che erano veramente autorizzati a scendere nel loro Santuario potessero farlo."
+story.rwa_5b_carnage.dlg.stage3_jane_urparp_death	Abbiamo portato Urparp sulla Terra, ma non siamo riusciti ad aiutarlo a rimanere ancorato. Questo fallimento provocherà senza dubbio la sua ira. Avete ancora la possibilità di evacuare, in modo che il nostro lavoro nel Sistema Solare possa continuare.
 story.rwa_5b_carnage.dlg.stage3_urparp_fail	"Quindi, alla fine, quello era il loro progetto..."
 story.rwa_5b_carnage.dlg.stage3_urparp_greeting	"Le loro difese si sono indebolite, e ora lo sento. Nove cuori, rannicchiati attorno al loro pietoso sacramento. Credevano di potermi sfuggire invocando il futuro, ma si sono rinchiusi in una camera sacrificale. Va' e uccidi. Il dio della carneficina è vicino."
 story.rwa_5b_carnage.dlg.stage3_urparp_spawned	"...No. Un chiodo forgiato con il mio nome sulle loro labbra. Non intendevano inchinarsi davanti al dio della carneficina. Intendevano intrappolarmi e farmi una chiave. Ascoltami, guerriero: finché resto qui, il loro rituale sta soffocando su se stesso, ma se cado, finiranno ció che hanno iniziato. Falli a pezzi. Ora."
 story.rwa_5b_carnage.dlg.stage3_urparp_win	"È fatta. Il sacrificio è compiuto. Nove voci si sono zittite e il loro sangue ha compiuto ció che i loro voti non potevano. Il guscio della <color=#FFFEC1>Sfera d'Argento</color> si è aperto. Gagtungr sta già arrivando. A questo mondo non resta molto tempo, mercenario. Ricorda questo momento. Ti è stato concesso l'onore di stare ai piedi del Trono Rosso e Oro nell'ora della sua venuta."
-story.rwa_5b_carnage.dlg.stage3_jane_urparp_death	Abbiamo portato Urparp sulla Terra, ma non siamo riusciti ad aiutarlo a rimanere ancorato. Questo fallimento provocherà senza dubbio la sua ira. Avete ancora la possibilità di evacuare, in modo che il nostro lavoro nel Sistema Solare possa continuare.
 story.rwa_5b_carnage.name	Dio della carneficina
 story.rwa_5b_carnage.objective0	Uccidete ogni essere umano nel Santuario AnCom.
 story.rwa_5b_carnage.objective1	Sta succedendo qualcosa al Sole. È autorizzata l'evacuazione verso la Magnum.
@@ -8395,6 +8575,7 @@ story.tez_2_interplan.desc	<color=#FFFEC1>Compito:</color> Raggiungi Duggur.
 story.tez_2_interplan.details	"<color=#FFFEC1>Dettagli:</color> Tezctlan ora controlla quasi tutta <color=#FFFEC1>Venere</color>. Persino <color=#FFFEC1>La <color=#FFFEC1>HIS Unveiled</color> di <color=#FFFEC1>AnCom</color> è caduta nelle mani dell'<color=#FFFEC1>Impero di Smeraldo</color>. <color=#FFFEC1>Tezctlan</color> ci ha ordinato di infiltrarci nella stazione <color=#FFFEC1>ISS</color>. Dobbiamo fornire una scorta al suo servitore. Per prima cosa, dobbiamo portarlo nel luogo in cui si apriranno i cancelli per Duggur, e poi procedere noi stessi nella bramfatura della <color=#FFFEC1>Luna</color>. Stiamo agendo come emissari dell'Impero di Smeraldo.<br><br><color=#FFFEC1>Informazioni aggiuntive:</color> <color=#FFFEC1>Tezctlan</color> ha menzionato che i taltnom hanno preso qualcosa dall'HIS Svelato che potrebbe aiutarlo a rimuovere diversi ostacoli all'espansione del suo Impero. Sembra, tuttavia, che sia entrato in una fase diplomatica. Ci sta inviando a negoziare con Fokerma, la Regina di Duggur."
 story.tez_2_interplan.dlg.space_contact_1	"Finalmente, <color=#FFFEC1>AnCom</color> si è visto strappare gli occhi ficcanaso. Tuttavia, ho trovato qualcosa di interessante. Mentre eri impegnato con la tua eterea nave, i miei fedeli servitori si sono infiltrati nel livello di ricerca degli Invisibili. Devo ammettere che il tuo mondo sembra sempre più interessante per l'espansione. Sai sia come adorare che come sorprendere. Ora ho una chiave che risolverà diversi vecchi problemi. Il tuo nuovo obiettivo è la stazione <color=#FFFEC1>ISS</color> in orbita attorno alla <color=#FFFEC1>Terra</color>. Invieró il mio servitore alla Magnum. Proteggilo: aprirà i cancelli per Duggur, dove ti recherai per consegnare il mio messaggio alla sua padrona."
 story.tez_2_interplan.dlg.space_eipschwitz	"Bene, un saluto dalla stiva della Magnum! Hai notato come Tezctlan ti ha aperto la strada verso Duggur, vero? Io sì. Ho passato anni a sperimentare con la dislocazione telefaturica. A quanto pare non è stato inutile. Sono riuscito a mettere le mani sui registri dei tuoi sensori di quasimorfosi. E sai cosa ho visto lì? Abbastanza per escogitare una soluzione definitiva alla questione terroristi e quasimorfi. Se mai ti stancassi di ballare al ritmo di Tezctlan, questa piccola cosa ti tornerà utile. Si chiama Bomba di Fase. La ricetta è già stata caricata sul fabbricatore della Magnum."
+story.tez_2_interplan.dlg.stage1_jane_herald_death	Senza il servitore, Tezctlan non potrà aprire il cancello per Duggur. Evacuate dalla stazione, e potremmo riprovare. Immagino che a Tezctlan non manchino psicopompi come questo.
 story.tez_2_interplan.dlg.stage1_Tezctlan_entrance	"Eccellente! L'influenza dell'atmosfera terrestre è più debole qui, e la <color=#FFFEC1>Luna</color> è in vista diretta. Conduci il mio servitore nel luogo designato, ed egli aprirà i cancelli per <color=#FFFEC1>Duggur</color>. Il cammino sarà libero. Entrerai nel portale e consegnerai il mio messaggio alla Regina <color=#FFFEC1>Fokerma</color>."
 story.tez_2_interplan.dlg.stage1_Tezctlan_open_portal	Ha fatto la sua parte. La strada è aperta. Potresti essere il primo mortale in assoluto ad entrare a <color=#FFFEC1>Duggur</color> e a farvi ritorno. Trova <color=#FFFEC1>Fokerma</color>: le parleró tramite te.
 story.tez_2_interplan.dlg.stage2_Fokerma_appears	"Un altro schiavo, offerto in sacrificio? <color=#FFFEC1>Gannix</color> si aggrappa ancora ai suoi vuoti riti... <color=#FFFEC1>Tezctlan</color>, sento odore di inganno prima ancora che le tue labbra possano pronunciare la menzogna. Davanti a me non c'è anima, solo un guscio vuoto. Anche se si fosse trattato di uno dei tuoi miserabili figli umani, la mia risposta sarebbe stata la stessa: negazione.<br><br>Ti ricordo da mille anni. E ora strisci fuori ancora una volta, traditore, falso Imperatore, usurpatore di troni. Accetta il mio rifiuto e brucia con esso. Noi restiamo i servi di <color=#FFFEC1>Gagtungr</color>, e non ci inchineremo davanti a nessun altro.<br><br>Un tempo, ci siamo sollevati al tuo fianco contro il tradimento di <color=#FFFEC1>Urparp</color>. Ma tu, sazio di adorazione mortale, ubriaco della dolcezza del gavvakh, sei diventato ció che un tempo hai ripudiato. Verrà l'ora e <color=#FFFEC1>Gagtungr</color> rivelerà di nuovo i Suoi volti. Allora implorerete misericordia."
@@ -8402,7 +8583,6 @@ story.tez_2_interplan.dlg.stage2_Jane_fokerma_death	Sembra che possiamo evacuarl
 story.tez_2_interplan.dlg.stage2_Tezctlan_arena_trigger	"La Grande Meretrice, <color=#FFFEC1>Fokerma</color>. Ti ho portato un'offerta degna? Basterà questo sacco di gavvakh a sigillare il patto che abbiamo stretto per distruggere <color=#FFFEC1>Urparp</color>?"
 story.tez_2_interplan.dlg.stage2_Tezctlan_entrance	"Trova Fokerma. Non la vedo da quando l'energia di <color=#FFFEC1>Urparp</color>, abbattuta dal mio colpo, è stata assorbita dal suolo di Marte. Ma tu la riconoscerai subito."
 story.tez_2_interplan.dlg.stage2_Tezctlan_kill_order	"Hai sentito tutto, <color=#FFFEC1>guerriero</color>. Questa miserabile ha scelto il suo destino. Io elimineró Duggur: ora detengo io questo potere. Ma prima, Fokerma deve essere neutralizzata. Nel suo regno è onnipotente. Non puoi ucciderla. Trova un modo! Recidi i fili del suo dominio, prosciuga le sue fonti di potere, toglile ogni appiglio in modo che debba riforgiarsi. Mentre lei ricuce la sua essenza, io le spianeró la strada ed estingueró il suo regno."
-story.tez_2_interplan.dlg.stage1_jane_herald_death	Senza il servitore, Tezctlan non potrà aprire il cancello per Duggur. Evacuate dalla stazione, e potremmo riprovare. Immagino che a Tezctlan non manchino psicopompi come questo.
 story.tez_2_interplan.name	Amore interplanetario
 story.tez_2_interplan.objective0	Scorta il servitore di Tezctlan fino al cancello di Duggur.
 story.tez_2_interplan.objective1	Recatevi a Duggur per un'udienza con Fokerma.
@@ -8631,6 +8811,7 @@ story.xio_4_tonatiuh.after	"Tonatiuh, il Nakal di Tezctlan, è stato eliminato. 
 story.xio_4_tonatiuh.briefing	"Operatore inviato sul luogo dell'operazione. Rilevate sette fonti di energia anomala. La geometria delle firme è distorta, qualcosa a metà tra un quasimorfo e una struttura di fase. Sembra che <color=#FFFEC1>tutti e sette gli oggetti siano Tonatiuh</color>. Per distruggere questo <color=#FFFEC1>Nakal</color>, tutte le sue parti devono trovarsi contemporaneamente al di fuori del mondo fisico. <color=#FFFEC1>Xiomara</color> è nelle vicinanze. Dice che ci supporterà non appena l'operatore raggiungerà Tonatiuh."
 story.xio_4_tonatiuh.desc	<color=#FFFEC1>Compito:</color> elimina Tonatiuh.
 story.xio_4_tonatiuh.details	"<color=#FFFEC1>Dettagli:</color> <color=#FFFEC1>Tonatiuh</color> è uno dei tre Nakal di Tezctlan. Non si tratta di un quasimorfo ordinario. Lo chiamano ""la risata del <color=#FFFEC1>Re di Gannix</color>"" perché è quasi impossibile bandirlo dal mondo fisico. Infrange le leggi dell'<color=#FFFEC1>eccolapse</color> e del <color=#FFFEC1>phasing</color>. Qualsiasi tentativo di distruggerlo non fa altro che innescare la sua rinascita. Xiomara ci ha detto che questo Nakal è ancorato al lato fisico della <color=#FFFEC1>bramfatura</color>, il pianeta <color=#FFFEC1>Venere</color>. Tuttavia, il prezzo è alto. Tonatiuh è stato ora diviso in sette parti. Bandire Tonatiuh richiede tempismo preciso, coordinazione e fortuna. Nessuno puó farlo da solo: Xiomara ha accettato di supportare personalmente l'operazione.<br><br><color=#FFFEC1>Informazioni aggiuntive:</color> Nakal Tonatiuh è cresciuto dalla materia Gannix, distorta dalla volontà di Tezctlan, sulle <color=#FFFEC1>Piattaforme MZ Fresco</color>. Tonatiuh ha bisogno solo di una piccola quantità di gavvakh: semmai, ne è un generatore vivente. Lady Xiomara dice che il suo potere è concentrato in tre maschere della risata nelle vicinanze. Se le riponi nello Scrigno del Silenzio, un sistema di sicurezza creato da Tezctlan nel caso in cui Tonatiuh si liberasse dal suo guinzaglio, la forza del Nakal sarà significativamente ridotta."
+story.xio_4_tonatiuh.dlg.jane_xiomara_death	Xiomara è stata espulsa dal mondo fisico. Non avremmo mai dovuto permettere che ció accadesse. L'evacuazione verso il Magnum è autorizzata, ma la nostra missione qui è fallita.
 story.xio_4_tonatiuh.dlg.tezctlan_guffaws_enter	"Come osi, mercenario? Tonatiuh ride da secoli e riderà a lungo anche dopo che la tua misera umanità sarà scomparsa. Prova a mettere le mani su una Maschera della Risata, e ricorderó il tuo volto per sempre. Credimi, non c'è destino peggiore per un essere umano."
 story.xio_4_tonatiuh.dlg.tezctlan_screams_enter	"Fermati, mercenario! Qualunque cosa ti abbia promesso quella <color=#FFFEC1>ingannevole stronza ragno</color>, io posso offrirti di più. Diventerai un condottiero degli eserciti dell'<color=#FFFEC1>Impero di Smeraldo</color> — mio sacerdote. Ma se osi mettere le mani su quella maschera, distruggeró tutto ció che possiedi. Non mettere alla prova la mia pazienza."
 story.xio_4_tonatiuh.dlg.tezctlan_snickers_enter	"Guarda in faccia il mio servo, mortale. Questa non è una risata, è l'anticipazione di una risata: la risatina di Tonatiuh quando sa già di aver vinto. Prendigli la maschera, se osi. Ti troveró e ti faró ridacchiare finché il sangue mescolato al gavvakh non ti sgorgherà dalla gola."
@@ -8642,7 +8823,6 @@ story.xio_4_tonatiuh.dlg.xiomara_stage1_greeting	"<color=#FFFEC1>Tonatiuh</color
 story.xio_4_tonatiuh.dlg.xiomara_stage1_warning	"Da qui, puoi raggiungere il luogo in cui Tonatiuh rinasce incessantemente nei suoi obelischi. Lo distruggerai ancora e ancora, finché di lui non rimarrà altro che... silenzio."
 story.xio_4_tonatiuh.dlg.xiomara_stage2_greeting	"Sono con te, <color=#FFFEC1>mercenario</color>. Non lasciarmi morire: senza di me, questa lotta sarà impossibile. Su questo piano, <color=#FFFEC1>Tonatiuh</color> vive e rinasce nel tuo mondo. Sette sentieri attraverso i quali si ricompone continuamente, tra risate e pietra. Spezzali tutti in una volta, e questa creatura soffocherà nel suo stesso urlo. Ogni parte di Tonatiuh deve essere distrutta simultaneamente.<br><br>E un'altra cosa... Sento la <color=#FFFEC1>Scatola del Silenzio</color>. È qui vicino. Metti le <color=#FFFEC1>maschere</color> al suo interno, e ognuna reciderà un nervo del suo potere. Allora ucciderlo sarà più facile. Molto più facile."
 story.xio_4_tonatiuh.dlg.xiomara_victory	"Lo senti, <color=#FFFEC1>umano</color>? Quel silenzio benedetto. Lascia che l'usurpatore urli nel vuoto, ma io... io finalmente posso respirare. Hai soffocato la sua risata, e l'hai fatto con tanta facilità, come se avessi la mano intorno alla sua gola. Mi piace il tuo modo di lavorare. Resta vicino a me ancora un po'. Avró bisogno di qualcuno che sappia come far tacere gli dei...<br><br>Evacua il clone, abbiamo molto altro da fare."
-story.xio_4_tonatiuh.dlg.jane_xiomara_death	Xiomara è stata espulsa dal mondo fisico. Non avremmo mai dovuto permettere che ció accadesse. L'evacuazione verso il Magnum è autorizzata, ma la nostra missione qui è fallita.
 story.xio_4_tonatiuh.name	La risata di Tonatiuh
 story.xio_4_tonatiuh.objective0	Trova gli obelischi e distruggili simultaneamente. Xiomara non deve morire.
 story.xio_4_tonatiuh.objective1	Evacuare
@@ -8672,6 +8852,7 @@ story.xio_5_shattered.briefing	"Capo, sembra che stiamo per giungere alla fine d
 story.xio_5_shattered.desc	<color=#FFFEC1>Compito:</color> Eliminare Tezctlan.
 story.xio_5_shattered.details	"<color=#FFFEC1>Dettagli:</color> <color=#FFFEC1>Tezctlan</color> è stato indebolito. I suoi Nakal sono stati distrutti. Ora rimane solo il <color=#FFFEC1>Tempio Piumato</color>, l'ultima fortezza della sua volontà. Qui si è manifestato completamente, lasciando <color=#FFFEC1>Gannix</color> alle spalle e arrendendosi completamente al dominio del mondo fisico. Questa è la nostra occasione per portare a termine ció che abbiamo iniziato. <color=#FFFEC1>Xiomara</color> riferisce che, nonostante la distruzione dei Nakal, Tezctlan conserva ancora l'immortalità personale. Ma la chiave della sua vita è nelle nostre mani. L'<color=#FFFEC1>Itzpapalotl</color>, collocato nel sarcofago nel Santuario di Tezctlan, lo renderà mortale. E allora potrà essere ucciso. Ma raggiungere il Santuario significherà resistere agli attacchi del signore immortale di Gannix.<br><br>Tuttavia, esiste una seconda via. Se recuperiamo il <color=#FFFEC1>Teschio del Destino</color>, possiamo usarlo per imprigionare Tezctlan. Dopodiché, la Signora lo getterà nel nulla.<br><br><color=#FFFEC1>Informazioni aggiuntive:</color> Il Tempio Piumato non è semplicemente una delle strutture di Gannix. È uno spazio costruito per mantenere i quasimorfi in uno stato stabile all'interno della realtà fisica. La punta di diamante dell'esercito dell'<color=#FFFEC1>Impero di Smeraldo</color> è concentrata qui. Il Tempio è instabile: laghi di fuoco si trovano ovunque, quindi la battaglia si svolgerà su un terreno estremamente insidioso. O lo distruggiamo qui per sempre, o lo imprigioniamo nel Teschio del Destino."
 story.xio_5_shattered.dlg.jane_stage1_warning	Fate attenzione. I sensori di quasimorfosi mostrano un'incredibile concentrazione di quasimorfi al livello successivo. Sembra che l'intero esercito dell'Impero di Smeraldo si trovi laggiù.
+story.xio_5_shattered.dlg.jane_xiomara_death	Non avremmo mai dovuto permettere che Xiomara venisse smembrata qui. La nostra missione è fallita. Avete la possibilità di evacuare e preservare per noi una risorsa così preziosa.
 story.xio_5_shattered.dlg.space_threemissions	"<color=#FFFEC1>Itzpapalotl</color>, la lancia di Tezctlan, ora è tua. Ora abbiamo almeno una possibilità di salvare l'umanità. <color=#FFFEC1>Tezctlan</color> ha vissuto nel mondo umano per migliaia di anni, nutrendosi di adorazione, paura e <color=#FFFEC1>gavvakh</color>. Ma c'è anche un altro aspetto. Si è affezionato troppo al vostro mondo, che è denso e pesante per noi. Per garantire la sua sopravvivenza, deve nascondersi dalla morte. Per questo, ha creato tre <color=#FFFEC1>Nakal</color> che lo rendono assolutamente invulnerabile. Devi distruggerli per aprire una breccia nella sua immortalità.<br><br>I tre Nakal custodiscono la chiave del suo potere. Sono tutti su <color=#FFFEC1>Venere</color>.<br><br><color=#FFFEC1>Nanauatzin</color>, a guardia del cancello che conduce al cuore di <color=#FFFEC1>Gannix</color>. Il suo fuoco eterno deve essere spento. Lo troverete a <color=#FFFEC1>Louhi-City</color>.<br><br>Il pazzo <color=#FFFEC1>Tonatiuh</color>, la cui festa demoniaca risuona come la risata di mille vittime. Egli fa la guardia alle <color=#FFFEC1>Piattaforme Fresco MZ</color>.<br><br>E il grande sacerdote esiliato <color=#FFFEC1>Topilzin</color>, il cui spirito è sigillato all'interno di un guscio che deve essere frantumato per sempre. Si trova a <color=#FFFEC1>Clotho-Node</color>.<br><br>Solo quando questi tre cadranno, Itzpapalotl potrà trovare la via per il cuore di Tezctlan. Supponendo, ovviamente, che sia guidata da una mano esperta. La tua mano. Aspetteró quell'ora con te, <color=#FFFEC1>umano</color>."
 story.xio_5_shattered.dlg.tezctlan_fight	"Distruggere i Nakal non ha cambiato nulla, sciocco! Sono completamente invulnerabile a qualsiasi arma forgiata nel tuo regno. Avvicinati e accetta la morte."
 story.xio_5_shattered.dlg.tezctlan_skull	"La mia antica nave... la mia casa... il luogo del mio sonno calmo e appagato... Le urla delle vittime, gli inni dei mietitori... Maledetto sia Eipschwitz, che mi ha strappato da quella beatitudine... Sto tornando... di nuovo..."
@@ -8684,7 +8865,6 @@ story.xio_5_shattered.dlg.xiomara_stage1_warning	"Se riesci a trovare le restant
 story.xio_5_shattered.dlg.xiomara_stage2_warning	"Davanti a te si cela la vittoria... o la sconfitta dell'intera umanità. Trova il sarcofago nel cuore del Tempio Piumato. Spingi Itzpapalotl nel suo scrigno aperto. Nel momento in cui il simbolo della morte umana apparirà sopra il sarcofago, Tezctlan diventerà mortale. Non se ne accorgerà nemmeno. E potrai ucciderlo.<br><br>Il potere del signore di Gannix è così grande che nessuna delle Maschere Piumate puó accompagnarti. Dovrai affrontarlo da solo.<br><br>Se sei riuscito a trovare il Teschio del Destino e hai avuto la lungimiranza di portarlo con te, posizionalo semplicemente davanti al volto di Tezctlan. Non potrà resistere al richiamo del suo antico ricettacolo."
 story.xio_5_shattered.dlg.xiomara_victory1	"È intrappolato nel suo piccolo giocattolo. Non resta che disperderlo. Questo Tempio contiene abbastanza energia da permettermi di piegarlo...<br><br>È fatta. Il signore di Gannix non è più in questo mondo.<br><br>Estrai il clone, capo. E poi saró pronto a incontrarti di persona. Ti sei guadagnato il mio abbraccio."
 story.xio_5_shattered.dlg.xiomara_victory2	"Sapevo che avresti saputo usare la Lancia come si deve. Dal momento in cui l'hai strappata dal grembo pietroso di Urparp su Marte, aspettavo che distruggesse il suo precedente padrone.<br><br>È fatta. Il signore di Gannix non è più in questo mondo.<br><br>Estrai il clone, capo. E poi saró pronto a incontrarti di persona. Ti sei guadagnato il mio abbraccio."
-story.xio_5_shattered.dlg.jane_xiomara_death	Non avremmo mai dovuto permettere che Xiomara venisse smembrata qui. La nostra missione è fallita. Avete la possibilità di evacuare e preservare per noi una risorsa così preziosa.
 story.xio_5_shattered.name	Smeraldo Frantumato
 story.xio_5_shattered.objective0	Metti Itzpapalotl nel sarcofago nel Santuario di Tezctlan. Dopodiché uccidilo.
 story.xio_5_shattered.objective1	"Difficile da credere, ma sembra che Tezctlan sia stato eliminato. Estrazione autorizzata."
@@ -8920,6 +9100,7 @@ tooltip.EquipWeaponWeight	Peso dell'arma equipaggiata
 tooltip.Essence	Essenza
 tooltip.EssencePower	Energia
 tooltip.EssenceStability	Stabilità
+tooltip.EstimatedEnemies	/~{0} unità
 tooltip.ExpiresAfter	Sporcizia dopo
 tooltip.ExploisionRadius	raggio di esplosione
 tooltip.ExploreLevel	esplora il livello
@@ -8930,6 +9111,8 @@ tooltip.ExtraApSkip	Nemico Aggiungi. Perdita AP dal dolore
 tooltip.ExtraObstaclePierce	Aggiungere elementi dannosi
 tooltip.ExtraThrowbackRange	Aggiungi raggio di respinta
 tooltip.FactionAssets	Attività
+tooltip.FactionDiscount	(Sconto {0}%)
+tooltip.FactionMarkup	(Margine di ricarico {0}%)
 tooltip.FactionStatus	Stato
 tooltip.FactionType	Tipo
 tooltip.Falloff	decadimento del danno
@@ -8942,11 +9125,6 @@ tooltip.FixateCyborgAddedChance	Possibilità di guarigione delle ferite tramite 
 tooltip.FixateHumanAddedChance	Possibilità di guarigione organica delle ferite
 tooltip.FixationHeal	Rigenerazione dalla stabilizzazione
 tooltip.FixWound	stabilizza le ferite
-tooltip.EstimatedEnemies	/~{0} unità
-tooltip.FactionMarkup	(Margine di ricarico {0}%)
-tooltip.FactionDiscount	(Sconto {0}%)
-tooltip.TravelTime	Tempo di percorrenza
-tooltip.RoomsCount	Camere
 tooltip.FloorsCount	Piani
 tooltip.FoodRegeneration	Rigenerazione HP saziante
 tooltip.FovLookAngleMult	Campo visivo
@@ -9007,7 +9185,6 @@ tooltip.MedicalCraft	Ricette mediche
 tooltip.MeleeAccuracy	Precisione del colpo
 tooltip.MeleeDamage	Danni da mischia
 tooltip.MissingHealthDamageIncrease	Danni/10 HP mancanti
-tooltip.TechLevelAbbreviation	LT {0}
 tooltip.Mission	Missione
 tooltip.MissionDifficulty	Difficoltà
 tooltip.MissionObjective	obiettivo della missione
@@ -9028,7 +9205,9 @@ tooltip.Pain	Dolore
 tooltip.pain_modifier	modifica del dolore
 tooltip.PainRegen	Rigenerazione del dolore
 tooltip.PainThresholdLimit	soglia del dolore
+tooltip.PerkActivation	Attivazione
 tooltip.PerkCooldownBonus	Tempo di ricarica del talento
+tooltip.PerkDuration	Durata dell'effetto
 tooltip.PhysicalResistPercent	resistenze fisiche
 tooltip.PhysicalResistsWeightModifier	Resistenza fisica/Peso
 tooltip.PhysicalWoundAddedDamage	Danni fisici da lesioni
@@ -9044,6 +9223,7 @@ tooltip.Power	Potere
 tooltip.PowerContentration	concentrazione di potere
 tooltip.PowerDelta	Guadagno di potenza
 tooltip.ProduceItems	Articoli prodotti
+tooltip.progression	Progressione
 tooltip.ProjExplosionChance	"Probabilità di esplosione delle munizioni pari a 12,7"
 tooltip.QmophGain	Quasimorfosi
 tooltip.QmorphEffect	La morfosi Q influenza il clone
@@ -9077,6 +9257,7 @@ tooltip.RevealingRange	Raggio di rilevamento
 tooltip.RevealingSignal	Rileva i nemici
 tooltip.ReviveCyborgs	Rianima i cyborg
 tooltip.ReviveHumans	Rivitalizza gli esseri umani
+tooltip.RoomsCount	Camere
 tooltip.RunActions	Puó interagire durante la corsa
 tooltip.SandmanFalloff	Riduzione del danno con il silenziatore
 tooltip.SandmanScatterAngle	Dispersione con silenziatore
@@ -9129,6 +9310,7 @@ tooltip.SymbiosisResists	Resistenza per dipendenza
 tooltip.TacticalCamo	I nemici non danno l'allarme
 tooltip.TechExpDelta	Guadagno tecnologico
 tooltip.TechLevel	Livello tecnologico
+tooltip.TechLevelAbbreviation	LT {0}
 tooltip.TechLevelProgress	Progresso tecnologico
 tooltip.Technology	Tecnologia
 tooltip.ThrowAutoHit	Lanci precisi
@@ -9144,6 +9326,7 @@ tooltip.TimeRemains	Tempo rimanente
 tooltip.TotalIncomeStat	Guadagno totale
 tooltip.ToxicPuddleChance	possibilità di inquinamento
 tooltip.TradeVolume	Volume degli scambi
+tooltip.TravelTime	Tempo di percorrenza
 tooltip.TriggersCannibalizm	Cannibalismo
 tooltip.TurnsToActivate	Timer di attivazione
 tooltip.TurnsToExplode	si trasforma in esplosione
@@ -9414,6 +9597,7 @@ ui.context.FixWound	stabilizzare la ferita
 ui.context.HealAllWounds	guarire tutte le ferite
 ui.context.Implant	Installare l'impianto
 ui.context.MeleeAttack	attacco
+ui.context.Move	mossa
 ui.context.no_food	il cibo non è disponibile
 ui.context.Open	aprire
 ui.context.RechargeBatteryCell	ricarica (5 celle della batteria)
@@ -10522,6 +10706,7 @@ ui.savedgames.saveslot	Salva slot
 ui.settings.12hourDescription	formato di 12 ore
 ui.settings.24hourDescription	formato 24 ore
 ui.settings.after_reload	LE MODIFICHE VENGONO APPLICATE DOPO IL RICARICA
+ui.settings.blackHoleEffect	Shader buco nero
 ui.settings.borderlesswindow	finestra senza bordi
 ui.settings.brightness	luminosità
 ui.settings.centercameraonmove	Centra la telecamera sul movimento del giocatore.
@@ -10568,10 +10753,12 @@ ui.settings.keyrepeatstartdelaymult	Ritardo del tasto tenuto premuto
 ui.settings.keythreshold	Ritardo di ingresso
 ui.settings.language	lingua
 ui.settings.largetext	testo grande
+ui.settings.limitBackgroundFramerate	FPS più bassi in background
 ui.settings.lockcamera	Telecamera bloccata
 ui.settings.lockcursor	Blocca il cursore
 ui.settings.lockFramerate	limite FPS
 ui.settings.magnumtraveldialogs	Dialogo durante i viaggi spaziali
+ui.settings.mapscrollspeed	velocità di scorrimento della mappa
 ui.settings.mastervolume	volume principale
 ui.settings.MobHealthOff	Mai
 ui.settings.MobHealthOn	Sempre
@@ -10585,7 +10772,6 @@ ui.settings.resetsettings	Ripristina le impostazioni predefinite
 ui.settings.resolution	risoluzione dello schermo
 ui.settings.screenmode	modalità schermo
 ui.settings.shadows	ombre
-ui.settings.blackHoleEffect	Shader buco nero
 ui.settings.shakecamera	tremolio della fotocamera
 ui.settings.shiftattack	Tiro di precisione
 ui.settings.showcompactedcombatlog	Mostra il registro di combattimento
@@ -10608,6 +10794,7 @@ ui.starvation.normal	normale
 ui.statue.caption	statua
 ui.teleporter.caption	Teletrasporto
 ui.terminal.caption	terminale informativo
+ui.tooltip.Additional	Slot 3
 ui.tooltip.ApplyUltimate	Fare domanda a
 ui.tooltip.Attack	Attacco
 ui.tooltip.Cancel	Cancellare
@@ -10632,6 +10819,9 @@ ui.tooltip.NextTarget	Prossimo obiettivo
 ui.tooltip.OpenDoor	Aprire
 ui.tooltip.PlaceObject	Posto
 ui.tooltip.PrevTarget	Obiettivo precedente
+ui.tooltip.Primary	Slot 1
+ui.tooltip.Secondary	Slot 2
+ui.tooltip.Servoarm	Slot 4
 ui.tooltip.TakeItem	Prendere
 ui.tooltip.Throw	Gettare
 ui.tooltip.tradeshuttle.barter	"Uno scambio di baratto standard. Aumenta leggermente la reputazione. Puoi specificare la categoria degli oggetti che desideri, il che aumenterà le tue possibilità di ottenerli."
@@ -11397,168 +11587,4 @@ woundtype.pierce	Ferita da perforazione
 woundtype.plasma	Plasma
 woundtype.poison	Avvelenamento
 woundtype.proton	Ionizzazione
-woundtype.shock	shock
-achieve.active_trader.desc	
-achieve.active_trader.name	
-achieve.alchemist.desc	
-achieve.alchemist.name	
-achieve.ancap_courts.desc	
-achieve.ancap_courts.name	
-achieve.annihilation.desc	
-achieve.annihilation.name	
-achieve.bbq.desc	
-achieve.bbq.name	
-achieve.become_death.desc	
-achieve.become_death.name	
-achieve.bleeds_out.desc	
-achieve.bleeds_out.name	
-achieve.blood_signed.desc	
-achieve.blood_signed.name	
-achieve.bluechip_operator.desc	
-achieve.bluechip_operator.name	
-achieve.body_count.desc	
-achieve.body_count.name	
-achieve.bookworm.desc	
-achieve.bookworm.name	
-achieve.burning_cradle.desc	
-achieve.burning_cradle.name	
-achieve.business_cost.desc	
-achieve.business_cost.name	
-achieve.cbeam_glitter.desc	
-achieve.cbeam_glitter.name	
-achieve.choose_life.desc	
-achieve.choose_life.name	
-achieve.clone_nightmare.desc	
-achieve.clone_nightmare.name	
-achieve.conqueror_worm.desc	
-achieve.conqueror_worm.name	
-achieve.cut_losses.desc	
-achieve.cut_losses.name	
-achieve.dead_alive.desc	
-achieve.dead_alive.name	
-achieve.die_canada.desc	
-achieve.die_canada.name	
-achieve.dog_clone.desc	
-achieve.dog_clone.name	
-achieve.expendable_asset.desc	
-achieve.expendable_asset.name	
-achieve.expendables.desc	
-achieve.expendables.name	
-achieve.extermination_quota.desc	
-achieve.extermination_quota.name	
-achieve.failed_success.desc	
-achieve.failed_success.name	
-achieve.fake_news.desc	
-achieve.fake_news.name	
-achieve.filed_expenses.desc	
-achieve.filed_expenses.name	
-achieve.final_form.desc	
-achieve.final_form.name	
-achieve.first_amendment.desc	
-achieve.first_amendment.name	
-achieve.flesh_wound.desc	
-achieve.flesh_wound.name	
-achieve.flies_honey.desc	
-achieve.flies_honey.name	
-achieve.full_circle.desc	
-achieve.full_circle.name	
-achieve.genocide_dividend.desc	
-achieve.genocide_dividend.name	
-achieve.go_deeper.desc	
-achieve.go_deeper.name	
-achieve.hasta_vista.desc	
-achieve.hasta_vista.name	
-achieve.headcase.desc	
-achieve.headcase.name	
-achieve.heaven_map.desc	
-achieve.heaven_map.name	
-achieve.hell_reality.desc	
-achieve.hell_reality.name	
-achieve.hellraiser.desc	
-achieve.hellraiser.name	
-achieve.henry_ford.desc	
-achieve.henry_ford.name	
-achieve.hold_beer.desc	
-achieve.hold_beer.name	
-achieve.homo_famelicus.desc	
-achieve.homo_famelicus.name	
-achieve.impossible_worlds.desc	
-achieve.impossible_worlds.name	
-achieve.industrial_slaughter.desc	
-achieve.industrial_slaughter.name	
-achieve.its_alive.desc	
-achieve.its_alive.name	
-achieve.legend.desc	
-achieve.legend.name	
-achieve.leviathan_falls.desc	
-achieve.leviathan_falls.name	
-achieve.leviathan_wakes.desc	
-achieve.leviathan_wakes.name	
-achieve.market_spoken.desc	
-achieve.market_spoken.name	
-achieve.million_voices.desc	
-achieve.million_voices.name	
-achieve.minimal_state.desc	
-achieve.minimal_state.name	
-achieve.moonshiner.desc	
-achieve.moonshiner.name	
-achieve.museum_piece.desc	
-achieve.museum_piece.name	
-achieve.need_hand.desc	
-achieve.need_hand.name	
-achieve.never_asked.desc	
-achieve.never_asked.name	
-achieve.new_deal.desc	
-achieve.new_deal.name	
-achieve.no_eyes.desc	
-achieve.no_eyes.name	
-achieve.no_staying.desc	
-achieve.no_staying.name	
-achieve.origin_story.desc	
-achieve.origin_story.name	
-achieve.orpheus_return.desc	
-achieve.orpheus_return.name	
-achieve.own_hands.desc	
-achieve.own_hands.name	
-achieve.pacifist.desc	
-achieve.pacifist.name	
-achieve.personnel_depreciation.desc	
-achieve.personnel_depreciation.name	
-achieve.pimped_gun.desc	
-achieve.pimped_gun.name	
-achieve.preferred_contractor.desc	
-achieve.preferred_contractor.name	
-achieve.prima_nocta.desc	
-achieve.prima_nocta.name	
-achieve.red_dawn.desc	
-achieve.red_dawn.name	
-achieve.replaceable_design.desc	
-achieve.replaceable_design.name	
-achieve.retail_investor.desc	
-achieve.retail_investor.name	
-achieve.six_six_six.desc	
-achieve.six_six_six.name	
-achieve.spanish_inquisition.desc	
-achieve.spanish_inquisition.name	
-achieve.spider_kiss.desc	
-achieve.spider_kiss.name	
-achieve.spotless_mind.desc	
-achieve.spotless_mind.name	
-achieve.stonks.desc	
-achieve.stonks.name	
-achieve.theseus_ship.desc	
-achieve.theseus_ship.name	
-achieve.think_about.desc	
-achieve.think_about.name	
-achieve.third_wheel.desc	
-achieve.third_wheel.name	
-achieve.too_big.desc	
-achieve.too_big.name	
-achieve.true_visage.desc	
-achieve.true_visage.name	
-achieve.use_head.desc	
-achieve.use_head.name	
-achieve.wicked_souls.desc	
-achieve.wicked_souls.name	
-achieve.woody_moves.desc	
-achieve.woody_moves.name	
+woundtype.shock	shock	
