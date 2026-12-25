@@ -43,6 +43,11 @@ Thanks!
 Source code is available on GitHub at https://github.com/NBKRedSpy/QM-ItalianTranslation
 
 # Changes
+## 1.1.2
+* 1.1 Support
+* Added new text via machine translation.
+* Any text that has changed has been replaced with a machine translation.  
+
 ## 1.1.1
 * Improved compatibility with legacy mods.
 
