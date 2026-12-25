@@ -11587,4 +11587,268 @@ woundtype.pierce	Ferita da perforazione
 woundtype.plasma	Plasma
 woundtype.poison	Avvelenamento
 woundtype.proton	Ionizzazione
-woundtype.shock	shock	
+woundtype.shock	shock
+bestiary.trait_detail.attack_share	AP per gli attacchi
+bestiary.trait_detail.can_panic	Può andare in panico
+bestiary.trait_detail.can_rage	Può infuriare
+bestiary.trait_detail.earliest_tl	Livello tecnologico più antico
+bestiary.trait_detail.expected_augmentations	Numero di incrementi
+bestiary.trait_detail.expected_implants	Numero di impianti
+bestiary.trait_detail.firemode	Possibilità di decisione tattica
+bestiary.trait_detail.ignores_allies	Attacchi senza riguardo per gli alleati
+bestiary.trait_detail.morale	Morale
+bestiary.trait_detail.morale_high	alto
+bestiary.trait_detail.morale_low	Basso
+bestiary.trait_detail.morale_medium	medio
+bestiary.trait_detail.no_eccolapse	Non si verifica alcuno cedimento
+bestiary.trait_detail.no_patrol	Non pattuglia
+bestiary.trait_detail.patrol	Se agisce come caposquadra, muove la squadra di <color=#FFFEC1>{2} - {3}</color> caselle ogni <color=#FFFEC1>{0} - {1}</color> turni.
+bestiary.trait_detail.scales	Diventa più forte man mano che aumenta la quasimorfosi
+bestiary.trait_detail.sleeps	Si addormenta periodicamente
+bestiary.trait_detail.steady_morale	non cambia
+bestiary.trait.agent.desc	Ha una maggiore probabilità di avere impianti di ricognizione
+bestiary.trait.agent.name	Agente
+bestiary.trait.animal.desc	Una bestia con artigli e zanne
+bestiary.trait.animal.name	Animale
+bestiary.trait.augmented.desc	Si ricorre più frequentemente a impianti e patti attivi.
+bestiary.trait.augmented.name	Aumentato
+bestiary.trait.bruiser.desc	Ha una maggiore probabilità di avere impianti per il combattimento corpo a corpo
+bestiary.trait.bruiser.name	Picchiatore
+bestiary.trait.civilian.desc	Ha accesso ad attrezzature e oggetti civili
+bestiary.trait.civilian.name	Civile
+bestiary.trait.combat_item_specialist.desc	Utilizza più frequentemente i consumabili da combattimento
+bestiary.trait.combat_item_specialist.name	Specialista in equipaggiamento da combattimento
+bestiary.trait.contractor.desc	Ha accesso all'equipaggiamento di tutte le fazioni
+bestiary.trait.contractor.name	Contraente
+bestiary.trait.cultist.desc	Ha accesso ad attrezzature e oggetti di culti quasimorfici
+bestiary.trait.cultist.name	Cultista
+bestiary.trait.cutting_edge_gear.desc	Ha accesso ad equipaggiamento di livello superiore all'attuale livello tecnologico della fazione.
+bestiary.trait.cutting_edge_gear.name	Attrezzatura all'avanguardia
+bestiary.trait.death_burst.desc	Esplode alla morte
+bestiary.trait.death_burst.name	Esplosione di morte
+bestiary.trait.disciplined.desc	Valuta la situazione circostante
+bestiary.trait.disciplined.name	Disciplinato
+bestiary.trait.emotionless.desc	Non va in panico<br>Non si infuria
+bestiary.trait.emotionless.name	Senza emozioni
+bestiary.trait.essence.desc	Ha affinità con le seguenti essenze:
+bestiary.trait.essence.name	Essenza
+bestiary.trait.field_support.desc	Maggiore probabilità di ricorrere alla medicina e di impiegare alleati in combattimento
+bestiary.trait.field_support.name	Assistenza sul campo
+bestiary.trait.fireforged.desc	Non diventa più forte con l'aumentare della quasimorfosi
+bestiary.trait.fireforged.name	Forgiato dal fuoco
+bestiary.trait.flying.desc	Può attraversare i burroni
+bestiary.trait.flying.name	Volare
+bestiary.trait.heavy.desc	Ha una maggiore probabilità di avere impianti protettivi
+bestiary.trait.heavy.name	Pesante
+bestiary.trait.hibernatable.desc	Si addormenta periodicamente
+bestiary.trait.hibernatable.name	Ibernabile
+bestiary.trait.human.desc	Homo Sapiens Sapiens regolare
+bestiary.trait.human.name	Umano
+bestiary.trait.hunter.desc	Rimane vigile e cerca i nemici più a lungo
+bestiary.trait.hunter.name	Cacciatore
+bestiary.trait.immobile.desc	Non riesco a muovermi
+bestiary.trait.immobile.name	Immobile
+bestiary.trait.iron_will.desc	Non si verifica alcuno cedimento
+bestiary.trait.iron_will.name	Volontà di Ferro
+bestiary.trait.legacy_gear.desc	Utilizza solo equipaggiamento di livello inferiore a quello tecnologico attuale della fazione
+bestiary.trait.legacy_gear.name	Legacy Gear
+bestiary.trait.manager.desc	Ha accesso ad attrezzature e oggetti di gestione intermedia
+bestiary.trait.manager.name	Manager
+bestiary.trait.medic.desc	Ha accesso ad attrezzature e articoli medici
+bestiary.trait.medic.name	Medico
+bestiary.trait.miner.desc	Ha accesso ad attrezzature e oggetti minerari
+bestiary.trait.miner.name	Minatore
+bestiary.trait.no_item_use.desc	Impossibile utilizzare i materiali di consumo
+bestiary.trait.no_item_use.name	Nessun manipolatore fine
+bestiary.trait.pain_immunity.desc	Impossibile inserire lo shock del dolore
+bestiary.trait.pain_immunity.name	Immunità al dolore
+bestiary.trait.possessed.desc	Diventa più forte man mano che aumenta la quasimorfosi
+bestiary.trait.possessed.name	Posseduto
+bestiary.trait.prisoner.desc	Ha accesso ad attrezzature e oggetti carcerari
+bestiary.trait.prisoner.name	Prigioniero
+bestiary.trait.quasimorph.desc	Una creatura proveniente da una bramfatura
+bestiary.trait.quasimorph.name	Quasimorfo
+bestiary.trait.reckless.desc	Si lancia in battaglia senza riflettere
+bestiary.trait.reckless.name	Spericolato
+bestiary.trait.respected.desc	Non rende ostili gli alleati quando li colpisce
+bestiary.trait.respected.name	Rispettato
+bestiary.trait.rigger.desc	Ha una maggiore probabilità di avere impianti attivi
+bestiary.trait.rigger.name	Rigger
+bestiary.trait.robot.desc	Essere artificiale cibernetico
+bestiary.trait.robot.name	Robot
+bestiary.trait.rogue.desc	Ha accesso ad attrezzature provenienti da piccole aziende
+bestiary.trait.rogue.name	Briccone
+bestiary.trait.soldier.desc	Ha una maggiore probabilità di avere impianti miliziani
+bestiary.trait.soldier.name	Soldato
+bestiary.trait.sorcerer.desc	Ha e utilizza i patti
+bestiary.trait.sorcerer.name	Stregone
+bestiary.trait.specialist.desc	Ha una maggiore probabilità di avere impianti per aggressione
+bestiary.trait.specialist.name	Specialista
+bestiary.trait.specops.desc	Ha accesso ad attrezzature e oggetti militari avanzati
+bestiary.trait.specops.name	Operazioni speciali
+bestiary.trait.tier_civilian.desc	lavoratore di basso livello
+bestiary.trait.tier_civilian.name	Dipendente
+bestiary.trait.tier_elite.desc	Il meglio del meglio
+bestiary.trait.tier_elite.name	Elite
+bestiary.trait.tier_security.desc	Addestramento all'uso delle armi da fuoco completato.
+bestiary.trait.tier_security.name	Sicurezza
+bestiary.trait.tier_son_of_a_gun.desc	Non incrociare il loro cammino
+bestiary.trait.tier_son_of_a_gun.name	Figlio di un cane
+bestiary.trait.worker.desc	Ha accesso alle attrezzature e agli oggetti dei lavoratori
+bestiary.trait.worker.name	Lavoratore
+bestiary.trait.science.desc	Ha accesso ad apparecchiature e oggetti tecnologici
+bestiary.trait.science.name	Scienziato
+gamekey.Ritual_ClearSlot.desc	Spazio libero (Rito)
+gamekey.Faction_Data.desc	Bestiario delle fazioni
+gamekey.Orders.desc	Dare un ordine
+label.bestiary_no_data	Nessun dato sui nemici per questa fazione
+label.bramfaturas	Bramfaturas
+label.free_market	Mercato libero
+mission.Control_counter	Oggetti difesi: {0}.
+mission.Robbery_stage_counter	{0}, elementi rimanenti: {1}.
+mission.Robbery_stage_counterNoData	{0}, i dati sono in fase di elaborazione.
+monster.chu_ceo_ChurchRevelation_male.desc	Ho inventato personalmente e giustificato teologicamente (con una convinzione fondata) la liturgia ecumenica. Ognuno può credere nella propria forma di fede, ma solo la Chiesa dell'Apocalisse ne viene pagata.
+monster.chu_ceo_ChurchRevelation_male.name	Giovanni Paolo VI
+monster.cor_ceo_CoreWard_male.desc	Sostiene che sotto ogni strato di regolite si cela puro capitale: basta soffiare via la polvere e prendere una pala.
+monster.cor_ceo_CoreWard_male.name	Kwamena Asamoah
+monster.ddr_ceo_DaydreamChems_female.desc	Un tempo vendeva pillole per sognare dal bagagliaio della sua navetta spaziale. Ora calibra i dosaggi per l'intero sistema anarco-capitalista. Crede che sarà il mercato a decidere quanta schizofrenia sia troppa.
+monster.ddr_ceo_DaydreamChems_female.name	Nathalie Lettmann
+monster.fra_ceo_FrancheComte_male.desc	Si definisce un "architetto della sicurezza". Crede che la libertà significhi conoscere il proprio posto, soprattutto se quel posto è di 2x3 metri e senza finestre.
+monster.fra_ceo_FrancheComte_male.name	Lucien Rochefort
+monster.gra_ceo_Grasshopper_male.desc	Ho costruito un impero commerciale partendo dal presupposto che se nessuno spara alla tua spedizione, probabilmente non vale la pena spedirla.
+monster.gra_ceo_Grasshopper_male.name	Hodaya Lehmann
+monster.plb_ceo_PlanetBridge_male.desc	Ognuna delle sue strutture è un contratto eterno firmato con sangue e sudore. Crede che l'architettura sia forza di volontà incastonata nella pietra solidificata sottovuoto.
+monster.plb_ceo_PlanetBridge_male.name	Ushijima Moromao
+monster.pmc_CoreWard_female.desc	Sfinito da infinite battaglie, ricoperto dalla polvere di pianeti interni ed esterni, un combattente che ha percorso chilometri di gallerie minerarie. Proprio come te, solo con un volto sconosciuto. Non ci sono altre differenze.
+monster.pmc_CoreWard_female.name	Sciopero
+monster.pmc_CoreWard_male.desc	Sfinito da infinite battaglie, ricoperto dalla polvere di pianeti interni ed esterni, un combattente che ha percorso chilometri di gallerie minerarie. Proprio come te, solo con un volto sconosciuto. Non ci sono altre differenze.
+monster.pmc_CoreWard_male.name	Sciopero
+monster.sun_ceo_Sunlight_male.desc	Un eremita con una veste marchiata, erede di un'antica stirpe celtica. Si dice che un tempo curasse una rivista digitale di lifestyle sulla SBN.
+monster.sun_ceo_Sunlight_male.name	Eric MacLatagain
+ui.terminal_eipschwitz.caption	professor Eipschwitz
+story.tutorial_1_defense.dlg.arsenal6	È qui che conserviamo la maggior parte del bottino che riportiamo dalle missioni, insieme alle ricompense per gli incarichi completati. Beh... conserviamo. Tempo passato. Ma speriamo di riempire di nuovo la stiva.
+story.tutorial_1_defense.dlg.arsenal7	Il nostro vecchio poligono di tiro... Solo un po' di divertimento, in realtà. Oggigiorno, la maggior parte dell'addestramento dei cloni viene effettuata modificando il <color=#FFFEC1>Chip di Classe</color>. Un giorno, saremo in grado di installare l'attrezzatura necessaria a bordo della Magnum.
+story.tutorial_1_defense.dlg.diapauseCabin5	Frank, so che ti stai ancora orientando. Ma non hai niente a che fare con la sala ricreativa. I Rossi stanno smantellando la nostra astronave proprio in questo momento. Vai all'ascensore e fai fuoco seriamente. Fai quello che sai fare meglio, caro.
+story.tutorial_1_defense.dlg.diapauseCabin6	Frank. Quella porta era chiusa a chiave per un motivo. La prossima volta, prova a contattarmi prima di iniziare a rimodellare l'astronave senza autorizzazione.
+story.tutorial_1_defense.dlg.diapauseCabin7	Non è il momento di gironzolare per l'astronave, Frank. Per la Resistenza, siamo sicari al soldo delle corporazioni. Distruggeranno tutto. Concentrati sulla difesa dell'astronave.
+story.tutorial_1_defense.dlg.medblock6	Una volta che avrai sistemato il nemico, Frank, avrai la Magnum tutta per te. Non c'è tempo da perdere a curiosare in ogni angolo.
+terminal.tut_1-1.desc	RISVEGLIO DI EMERGENZA<br><color=#FFFEC1>Clone: Francis Reid-Daly</color><br><color=#FFFEC1>Ripresa interrotta da: Jane</color><br><color=#FFFEC1>Registrazione allegata</color><br><br>Capo, le navette d'assalto sono state lanciate da <color=#FFFEC1>Phobos</color>. Le truppe della <color=#FFFEC1>Resistenza Civile</color> sono a bordo. Risveglierò Frank dal suo recupero post-diapausa, lo guiderò attraverso l'astronave e aiuterò a respingere la squadra d'abbordaggio. Dovremo ridurre il briefing standard all'essenziale.
+terminal.tut_1-2.desc	MEMORANDUM OPERATIVO<br><color=#FFFEC1>Recupero della memoria dopo la diapausa</color><br><br>Non riesci a mettere insieme i pensieri? Sei disorientato? Continua a leggere. Questo testo contiene dei trigger mnemonici per ripristinare la tua memoria.<br><br>L'HIS Magnum è la base mobile della compagnia militare privata Magnum. Il Comando accetta contratti; gli agenti clone svolgono incarichi su stazioni appartenenti ai clienti e ai loro concorrenti. Tu sei uno di questi cloni.<br><br>Al tuo ritorno, consegna il bottino e l'equipaggiamento rimanente. Avrai circa un'ora per curare le ferite gravi e riposare. Poi torna nella tua capsula di diapausa. Il tuo metabolismo accelerato ti permette di recuperare rapidamente ma richiede molta energia. Tra un incarico e l'altro, le tue funzioni vitali sono sospese per conservare le provviste.<br><br>Il tuo prossimo risveglio è a discrezione del capo.
+terminal.tut_1-3a.desc	MEMORANDUM INTERNO<br><color=#FFFEC1>Relazioni con i clienti</color><br><br>Le compagnie militari private sono classificate come nemici pubblici. La violenza contro di noi non ha le stesse conseguenze di un attacco a un normale partecipante al sistema anarco-capitalista.<br><br>Questo non impedisce alle aziende di pagare per i nostri servizi. Per le operazioni palesi, hanno le loro forze di sicurezza. Per gli attacchi ai concorrenti, hanno noi.<br><br>Un contratto attivo non garantisce protezione. Non aspettatevi che il cliente riconosca alcun collegamento con voi se venite arrestati.
+terminal.tut_1-3b.desc	RAPPORTO DEL TEAM DI ANALISI<br><color=#FFFEC1>Resistenza Civile</color><br><br>Un'organizzazione che opera al di fuori del <color=#FFFEC1>sistema anarco-capitalista</color> e che propugna la restaurazione degli stati distrutti dalla <color=#FFFEC1>Grande Rivoluzione Anarchica</color>. Considera l'ordine corporativo un'usurpazione del potere.<br><br>Classificata come <color=#FFFEC1>Nemico Pubblico</color>. Pur condividendo questo status con le compagnie militari private, considera i mercenari come lacchè armati delle corporazioni.<br><br>Non aspettatevi solidarietà quando entrerete in contatto. Ai loro occhi, nemmeno l'assenza di un contratto attivo con una corporazione ci rende neutrali.
+terminal.tut_1-4a.desc	MEMORANDUM INTERNO<br><color=#FFFEC1>Da: Jane</color><br><br>Capo, mi oppongo fermamente a qualsiasi ulteriore lavoro per <color=#FFFEC1>AnCom</color>. Abbiamo risvegliato <color=#FFFEC1>Tezctlan</color> su <color=#FFFEC1>Venere</color> con le nostre stesse mani. Non credo che sia stata una sorpresa per i nostri clienti, qualunque cosa possano dirti.<br><br>La decisione è tua e io farò il mio lavoro, ma ti suggerisco di accettare il nostro prossimo contratto da qualcuno che non abbia bisogno di trasformare il Sistema Solare. Una normale lotta per denaro e influenza mi andrebbe benissimo.<br><br>Le nostre risorse stanno finendo. Non possiamo permetterci di essere idealisti.
+terminal.tut_1-4b.desc	ARCHIVIO CONTRATTI<br><color=#FFFEC1>Contratto n. 19</color><br><color=#FFFEC1>Cliente: AnCom</color><br><color=#FFFEC1>Stato: Pagato</color><br><br>Tutti gli incarichi su <color=#FFFEC1>Venere</color> completati. <color=#FFFEC1>Il professor Eipschwitz</color> è stato liberato da una prigione aziendale della <color=#FFFEC1>Franca Contea</color> e consegnato al luogo di lavoro. Obiettivo dichiarato: fermare la quasimorfosi. Risultato effettivo: il risveglio di <color=#FFFEC1>Tezctlan</color>.<br><br>Conseguenze: la società <color=#FFFEC1>Fresco</color> è stata distrutta. I suoi beni su Venere sono stati divisi tra i partecipanti al mercato rimanenti e i quasimorfi di Tezctlan. Questi ultimi hanno acquisito la capacità di rimanere nella realtà fisica. Meccanismo sconosciuto.<br><br>Il cliente ha accettato il lavoro senza obiezioni.
+terminal.tut_2-1.desc	SERVIZIO MEDICO<br><color=#FFFEC1>Preparazione alla stampa di un agente</color><br><br>La biostampante crea un corpo adulto. La formazione della personalità e l'addestramento al combattimento richiedono due set di dati basati su chip.<br><br>Il <color=#FFFEC1>chip mentale</color> riproduce il profilo psicologico di una persona specifica. Il <color=#FFFEC1>chip di classe</color> fornisce il programma di addestramento militare.<br><br>Controllare entrambi i chip prima della stampa. Non si sceglie solo cosa l'agente può fare, ma anche chi sarà.
+terminal.tut_2-2.desc	TERMINALE SBN<br><color=#FFFEC1>La tua connessione al Sistema Solare</color><br><br>SBN è una società di media e l'operatore dell'unico social network del sistema anarco-capitalista. Messaggi privati, notizie, comunità chiuse e canali aziendali coesistono qui su diversi livelli. L'accesso dipende dal profilo dell'utente.<br><br>Questo terminale è connesso tramite una <color=#FFFEC1>backdoor illegale PMC</color> che rivela il livello contrattuale nascosto. Qui, le aziende commissionano operazioni con cui non vogliono essere associate pubblicamente.
+terminal.tut_2-3a.desc	RIFERIMENTO MEDICO<br><color=#FFFEC1>Formazione del cervello</color><br><br>Un clone viene stampato come un adulto. Il suo cervello viene formato utilizzando nanoacidi, che creano una struttura neurale basata su uno specifico profilo psicologico.<br><br>Un clone è un'arma efficace. Prova paura, dolore, attaccamento e piacere. L'origine artificiale di queste risposte non le rende meno reali.<br><br>Tenetelo presente quando eseguite procedure mediche.
+terminal.tut_2-3b.desc	AVVISO MEDICO<br><color=#FFFEC1>Metabolismo accelerato</color><br><br>Il corpo di un clone ripara rapidamente i tessuti danneggiati ed elabora le sostanze tossiche. Queste stesse caratteristiche accelerano lo sviluppo di dipendenze chimiche.<br><br>Sebbene le sostanze vengano rapidamente eliminate dall'organismo, il loro utilizzo non è privo di conseguenze.<br><br>Segnalate al servizio medico tutti i farmaci assunti durante un incarico, inclusi quelli che non considerate medicinali.
+terminal.tut_2-3c.desc	PROTOCOLLO DI BIOPRINTING<br><color=#FFFEC1>Limite di copie</color><br><br>L'esistenza simultanea di più cloni che condividono un profilo psicologico causa disturbi comportamentali. L'effetto colpisce tutte le copie, inclusa la prima creata.<br><br>La capacità di controllare i propri impulsi si indebolisce. Questo fenomeno è noto come <color=#FFFEC1>ferocia da moltiplicazione</color>.<br><br>Non stampare un'altra copia finché il clone precedente è in vita. La diapausa non esenta un clone da questa restrizione.
+terminal.tut_3-1.desc	ARSENAL<br><color=#FFFEC1>Supporto materiale per la pace universale</color><br><br>Il fondamento giuridico del sistema anarco-capitalista è il <color=#FFFEC1>NAP</color>, il principio di non aggressione: 1) chiunque attacchi per primo diventa un Nemico Pubblico; 2) attaccare un Nemico Pubblico non viola il NAP. L'intero sistema ancap si basa su queste due eleganti regole.<br><br>Per sostenere quest'ordine, le corporazioni lavorano senza sosta producendo pistole, fucili d'assalto, lanciafiamme e altri strumenti di coesistenza pacifica. La selezione continua a crescere. Rinunciare alla violenza richiede calibri sempre più grandi.<br><br>Le armi, le munizioni e l'equipaggiamento della nostra PMC sono custoditi qui. È qui che finisce il bottino delle missioni. È qui che si ritira l'equipaggiamento prima del prossimo dispiegamento.<br><br>C'è ancora spazio nell'arsenale. Ci aspettiamo che tu ponga rimedio a questa situazione, man mano che conoscerai i pacifici abitanti del Sistema Solare.
+terminal.tut_3-2.desc	SALA DEI TROFEI<br><color=#FFFEC1>Equipaggiamento non standard</color><br><br>L'equipaggiamento esotico recuperato durante le missioni è conservato qui.<br><br>Questo non è un museo, con la possibile eccezione di quella stupida lastra al centro.<br><br>I trofei possono essere portati in combattimento, ma è preferibile scoprire prima come funzionano.
+terminal.tut_3-3.desc	Fresco mi ha aiutato a tornare dalla Terra su Venere, ma sei stato tu ad aiutare Eipschwitz a completare il rituale del mio risveglio.<br><br>Accetta questo dono, mercenario. Ricordo i servizi resi e so come ricompensarli.<br><br>Vieni su Venere. L'Impero di Smeraldo ha lavoro per te.
+terminal.tut_eipschwitz.desc	Oh! Tu. Sì, proprio tu. Ah, sei un clone? Beh, ci mancherebbe altro. Il tuo capo tiene una testa vivente e parlante su uno scaffale nella stiva. Un po' perverso, non credi?<br><br>Permettimi di presentarmi. Dottor <color=#FFFEC1>Eipschwitz</color>. Jane ti ha parlato di me? No? Caspita. Vi tengono all'oscuro, cloni, vero? Affamati di informazioni. Praticamente malnutriti.<br><br>Comunque! Ho inventato il <color=#FFFEC1>Dislocatore Telefaturico</color>. Un dispositivo che permette a umani e cloni di viaggiare nelle <color=#FFFEC1>bramfaturas</color>. Parola sconosciuta? Allora ascolta attentamente. I corpi celesti possiedono involucri non fisici. Interi mondi, bada bene, con i loro abitanti. Questi involucri si chiamano <color=#FFFEC1>bramfaturas</color>.<br><br>E i loro abitanti? <color=#FFFEC1>Quasimorfi</color>. In determinate condizioni, possono attraversare il confine e entrare nel nostro mondo fisico. In un modo estremamente sgradevole per chiunque si trovi nelle vicinanze. La quasimorfosi si verifica quando il confine tra i nostri mondi si assottiglia. E cosa lo rende così sottile? <color=#FFFEC1>Gavvakh</color> che scorre attraverso lo strato fisico della realtà. La sofferenza nella sua forma più pura e concentrata.<br><br>Tante parole grosse e spaventose? Lo so, lo so. Essere un bravo tiratore può farti ottenere contratti, ma la testa di un clone ha dei limiti quando si tratta di comprendere l'universo. Ecco perché il tuo capo tiene la mia testa in giro. Ora! Dammi i componenti giusti e posso costruirti un motore che porterà questa intera nave nei bramfaturas! Immagina! Il luogo stesso da cui provengono quei mostri, aperto alla ricerca scientifica! Potremmo andarci! Potremmo fare esperimenti!<br><br>Ho dimostrato che si poteva fare nel laboratorio di Fresco su Mercurio. Fresco ora non c'è più. Ed eccomi qui, a prendere polvere nella tua stiva.<br><br>Sì, sono stato io a svegliare <color=#FFFEC1>Tezctlan</color>. Con il tuo aiuto, bada bene. Dev'essere terribile nei report aziendali. Heh-heh. Hai le mie condoglianze.<br><br>Senti, fammi un favore. Dì al tuo capo che ho bisogno di un laboratorio. Ti costruirò un motore telefaturico che ti farà ringraziare per anni! Vuoi sapere come fermare quello che sta succedendo su Venere? Allora hai bisogno dell'uomo che l'ha iniziato.<br><br>Basta imbullonare il tavolo, per favore? Ieri ero COSÌ vicino a ricordare una formula, e poi hai cambiato il vettore velocità... Ora c'è un martedì in più nei miei calcoli.<br><br>Dimmi... Hai due braccia, giusto? Bene. Per ora basta. Non stamparne una terza. Continua a discutere... Chiedi a Mercurio! Anche se non ti risponderà. Non dopo Fresco. Non ci parliamo più. Abbiamo litigato.<br><br>Bene. Dov'è la mia matita? Guarda dietro l'orecchio.<br><br>Shhh. Lo senti? Te l'avevo detto, le consulenze sono solo su appuntamento!<br><br>Heh-heh-heh-heh. Bene, eccoci qui. Li ho prenotati tutti... Non ricordo però dove.<br><br>Heh-heh-heh-heh. Heh-heh-heh. Heh-heh. Heh-heh-heh-heh. Heh-heh-heh. Heh-heh-heh. Heh...
+ui.activity.Combat	battagliero
+ui.activity.Follow_Attack	attaccando
+ui.activity.Follow_FollowCreature	seguente
+ui.activity.Follow_FollowOwner	seguente
+ui.activity.Follow_GoToCell	trasloco
+ui.activity.Follow_HoldCover	difendere
+ui.activity.Follow_HoldPosition	difendere
+ui.activity.Follow_Loot	saccheggio
+ui.activity.Follow_LootStorage	saccheggio
+ui.activity.Follow_PickUp	saccheggio
+ui.activity.Follow_Roam	pattugliamento
+ui.caption.orders	CONTROLLO ALLEATO
+ui.combatlog.AttackCreature	A %CREATURE% è stato ordinato di attaccare %TARGET%.
+ui.combatlog.AttackObstacle	A %CREATURE% è stato ordinato di attaccare un ostacolo.
+ui.combatlog.FollowCreature	A %CREATURE% è stato ordinato di seguire %TARGET%.
+ui.combatlog.HoldCover	A %CREATURE% è stato ordinato di mettersi al riparo.
+ui.combatlog.HoldPosition	A %CREATURE% è stato ordinato di mantenere la posizione.
+ui.combatlog.LootInRadius	A %CREATURE% è stato ordinato di saccheggiare.
+ui.combatlog.LootStorage	A %CREATURE% è stato ordinato di saccheggiare.
+ui.combatlog.PickUp	A %CREATURE% è stato ordinato di saccheggiare.
+ui.combatlog.Roam	A %CREATURE% è stato ordinato di pattugliare la zona.
+ui.context.OrderAllAllies	Tutti gli alleati
+ui.context.OrderProxyAllies	Squadra Proxy
+ui.context.OrderRegularAllies	Alleati regolari
+ui.context.OrderVipAllies	VIP
+ui.credits.translation_help	Guida alla localizzazione
+ui.credits.translation_helpers	kwkn — localizzazione giapponese<br>Guly — localizzazione spagnola
+ui.dialog.npc_jane	Le corporazioni possono possedere le stazioni e gestire il sistema. Ma a noi bastano un piccolo team di comando, un'astronave e una biostampante.<br><br>La Magnum è ciò che ci permette di sopravvivere. Se perdiamo l'astronave, non ci sarà più nessun posto dove stampare il tuo sostituto.<br><br>Guardami negli occhi, Frank. Sto parlando del nostro futuro.
+ui.dialog.npc_pilot	Sulla mappa tutto sembra vicino. Solo pochi centimetri tra due punti. Per la Magnum, questo può significare settimane o mesi di volo. Trascorrerete quel tempo in diapausa. Il resto del Sistema non dormirà.<br><br>Mentre siamo in viaggio, le corporazioni stanno lanciando nuove armi, conducendo guerre e spartindosi le stazioni. Il contratto per cui siamo diretti potrebbe scadere prima ancora del nostro arrivo. Ecco perché il capo controlla prima la scadenza dell'incarico e i tempi di viaggio.<br><br>Tuttavia, il tempo di viaggio gioca anche a nostro favore. Se mettiamo in coda la produzione in anticipo, il nostro equipaggiamento sarà pronto al nostro arrivo.<br><br>Il capo sceglie la destinazione. Io mi assicuro che arriviamo in tempo.
+ui.dialog.robbery_evac_lost_items	Brutte notizie. Il contatore dello scanner indica che gli oggetti che dovevamo recuperare dalla stazione non ci sono più. Sono stati distrutti o il nemico è riuscito a portarli via. Il cliente ha contrassegnato la missione come fallita. Avete una finestra di tempo per l'evacuazione.
+ui.dialog.spacemodetutorial_after_magnum_cargo_controller	Dopo ogni missione, devi smistare il bottino. A sinistra c'è l'inventario del clone di ritorno. A destra c'è la stiva della Magnum. Decidi cosa tiene l'operatore e cosa va a bordo dell'astronave.<br><br>La <color=#FFFEC1>stiva</color> ha un numero limitato di scomparti, ma puoi riporvi tutti gli oggetti che vuoi. Puoi spostare liberamente gli oggetti tra gli scomparti.
+ui.dialog.spacemodetutorial_after_magnum_cargo_keyboard	Dopo ogni missione, devi smistare il bottino. A sinistra c'è l'inventario del clone di ritorno. A destra c'è la stiva della Magnum. Decidi cosa tiene l'operatore e cosa va a bordo dell'astronave.<br><br>La <color=#FFFEC1>stiva</color> ha un numero limitato di scomparti, ma puoi riporvi tutti gli oggetti che vuoi. Puoi spostare liberamente gli oggetti tra gli scomparti. Tieni premuto {0} mentre sposti un oggetto per trasferire tutte le pile di quell'oggetto contemporaneamente.
+ui.dialog.spacemodetutorial_after_roguecity_cargo	proposito, la stiva della Magnum richiede un po' di pratica. I nuovi cloni si confondono di continuo, quindi abbiamo preparato una guida rapida.<br><br>Ci sono due pulsanti in alto a destra: <color=#FFFEC1>Impostazioni scheda</color> e <color=#FFFEC1>Ordina</color>.<br><br>In Impostazioni scheda, puoi dare un nome alla scheda e scegliere quali categorie di oggetti contiene. L'interruttore <color=#FFFEC1>Tutto</color> attiva o disattiva tutte le categorie contemporaneamente.<br><br>Il pulsante <color=#FFFEC1>Ordina</color> distribuisce automaticamente gli oggetti tra le schede in base ai loro filtri, iniziando dalla scheda più a destra. Tutto ciò che non corrisponde a un filtro va nella prima scheda. Gli oggetti vengono quindi ordinati per tipo e dimensione.<br><br>Disattiva <color=#FFFEC1>Riceve e distribuisce oggetti</color> per escludere una scheda dall'ordinamento. Il suo contenuto rimane invariato e non vengono aggiunti nuovi elementi. Questa opzione è disattivata per impostazione predefinita per le ultime tre schede.<br><br>Questo è tutto. Oh... quasi dimenticavo. Non c'era nessuna saldatrice nella stazione.
+ui.dialog.spacemodetutorial_barter_finish	Bene, capo. Ora siamo da soli e l'intero Sistema Solare è a nostra disposizione per essere esplorato. Certo, laggiù le cose sono un po' caotiche, ma questa è una buona notizia per noi. Significa che non rimarremo mai senza lavoro. Prima di proseguire, però, ci sono un paio di cose che vorrei portare alla tua attenzione.<br><br>Mentre stavamo ripulendo <color=#FFFEC1>Rogue City</color>, ci siamo imbattuti in un PCPU (Portable Computing Personal Unit) dell'AnCom. A quanto pare, era pieno di <color=#FFFEC1>dati classificati</color>. Finora sono riuscito a decifrarne solo una parte. Qualcosa sulla quasimorfosi e la Resistenza Civile. Sto ancora cercando di decifrare i dettagli.<br><br>Ne ho fatto una copia per noi, per ogni evenienza. Ma l'originale potrebbe fruttarci un bel po' di soldi. Potremmo restituire i dati all'AnCom. Sono sicuro che sarebbero interessati a riaverli. Oppure potremmo cercare un'offerta migliore. A te la scelta.<br><br>E un'ultima cosa. Non devi per forza spulciare i noiosi dossier aziendali che i nostri analisti hanno compilato dai report di SBN per capire con quali aziende vale la pena collaborare. C'è un modo più semplice. Apri la schermata di qualsiasi azienda che ti interessa e controlla la scheda "Tecnologie". Ti darà un'idea di cosa possono offrirci come ricompensa per la nostra collaborazione.<br><br>Chissà? Magari qualche novità particolarmente interessante ti convincerà a concentrarti sulla collaborazione con una determinata azienda. Oppure, dare un'occhiata all'arsenale di qualcun altro ti farà riflettere due volte prima di lasciargli diventare troppo potente.
+ui.dialog.spacemodetutorial_barter_ship	Questa è la schermata di gestione dell'<color=#FFFEC1>HIS Magnum</color>. Puoi accedere all'elenco degli operatori e alla stiva in alto a destra.<br><br>Ora ci serve <color=#FFFEC1>Rifornimento</color>. Abbiamo il componente necessario per l'aggiornamento, quindi è contrassegnato da un segno più giallo.<br><br>Successivamente, trova il pulsante <color=#FFFEC1>Aggiorna</color> a sinistra e seleziona Nastro trasportatore. Anche questo avrà un segno più.<br><br>Gli altri sistemi del Magnum vengono aggiornati allo stesso modo. Puoi anche verificare quali componenti sono necessari per ogni aggiornamento proprio qui.
+ui.dialog.spacemodetutorial_barter_trade	Questa è la schermata di scambio. Seleziona gli oggetti che sei disposto a cedere dalla stiva della Magnum, spostali nell'area di scambio e premi <color=#FFFEC1>Vendi</color>. La corporazione ti darà dei Dignitas, che potrai spendere per gli scambi.<br><br>Poi passa alla seconda scheda in alto per vedere l'inventario della stazione. Trova la Saldatrice e premi il pulsante alla sua destra per selezionarne una da acquistare. Quindi premi Acquista. La Saldatrice verrà inserita direttamente nella stiva della Magnum.<br><br>La nostra attività è illegale, quindi il commercio ordinario è fuori discussione. Tutto dipende dalla reputazione. Migliore è la nostra reputazione con una fazione, migliori saranno gli affari che otterremo. Se la nostra reputazione scende sotto zero, scordati di ottenere un buon affare. La fazione ti offrirà uno scambio casuale.
+ui.dialog.spacemodetutorial_barter_trade_done	Bene, abbiamo la <color=#FFFEC1>Saldatrice</color>. Ora possiamo metterci al lavoro sul Magnum.<br><br>A quanto pare il danno ha colpito il Nastro Trasportatore. Su questa navicella spaziale tutto è collegato a tutto il resto. Onestamente, non ho idea di quante generazioni di ingegneri ci abbiano lasciato questo groviglio di sistemi obsoleti.<br><br>Va bene. Premi <color=#FFFEC1>Navicella spaziale</color> in basso a destra.
+ui.effect.CobraThrowBuff.caption	Lancio del cobra
+ui.effect.CobraThrowBuff.desc	Invisibile a distanza fino all'attacco
+ui.label.select_order_target	Ordine di selezione
+ui.magnum.ritual.clear_slot	Spazio libero
+ui.order.AttackCreature	Attacco
+ui.order.AttackObstacle	Attacco
+ui.order.FollowCreature	Seguire
+ui.order.HoldCover	Mettiti al riparo
+ui.order.HoldPosition	Mantenere la posizione
+ui.order.LootInRadius	Saccheggia nei dintorni
+ui.order.LootStorage	Bottino
+ui.order.PickUp	Bottino
+ui.order.Roam	Pattugliare la zona
+ui.settings.Interface.confirmReset	Sei sicuro di voler ripristinare le opzioni dell'interfaccia alle impostazioni predefinite?
+ui.terminal_eipshwitz.caption	Testa di Eipschwitz
+ui.bestiary.completion_progress	Avanzamento: {0}
+ui.bestiary.insufficient_data	DATI INSUFFICIENTI
+ui.bestiary.action_points_attacks	{0} (attacchi: {1})
+ui.bestiary.damage_types	Tipi di danni
+ui.bestiary.dodge_chance	Dodge medio
+ui.bestiary.kills_full	Uccisioni: {0}
+ui.bestiary.kills_for_data	Uccisioni necessarie per sbloccare questi dati: {0}
+ui.bestiary.melee_damage	Danni a mani nude
+ui.bestiary.regen_per_turn	{0} ({1}/turno)
+ui.bestiary.resist_chance	Possibilità di raggiungere la media:
+ui.bestiary.resist_detail	Resistenza al danno {0}
+ui.bestiary.resist_max	Massimo:
+ui.bestiary.resist_min	Minimo:
+ui.bestiary.resist_static	Nessuna variazione
+ui.bestiary.resistances	Resistenze medie
+ui.tez_slab_tut_3-3.caption	REGALO DA TEZCTLAN
+gamekey.Arsenal_Sort.desc	Ordina la scheda corrente
+gamekey.Arsenal_ManageCargo.desc	Scheda Configura
+gamekey.Map_MoveUp.desc	Scorri la minimappa verso l'alto
+gamekey.Map_MoveDown.desc	Scorri la minimappa verso il basso
+gamekey.Map_MoveLeft.desc	Scorri la minimappa a sinistra
+gamekey.Map_MoveRight.desc	Scorri la minimappa a destra
+gamekey.Space_SlowDown.desc	Rallenta il tempo (spazio)
+gamekey.Space_SpeedUp.desc	Accelerare il tempo (spazio)
+gamekey.Starmap_Info.desc	Informazioni (Mappa del sistema)
+gamekey.PrepareRaid_SwapSide.desc	Cambio di lato (briefing)
+tutorial.stock_market.dialog	Il terminale SBN sulla nostra nave non è solo per bellezza, capo. Ci dà accesso al <color=#FFFEC1>Mercato Azionario</color>.<br><br>La borsa elenca tutte le fazioni attive. Selezionane una qualsiasi per aprire il relativo pannello informativo. Ci sono un sacco di cose utili. Ad esempio, il pannello a destra del ritratto del leader e dell'icona del tipo di fazione mostra la <color=#FFFEC1>strategia</color> attuale della fazione: cosa stanno cercando di ottenere, quali missioni stanno generando e a volte anche cosa si aspettano da noi.<br><br>Qui troverai anche le risorse della fazione, il livello tecnologico e il punteggio di potenza. Presta attenzione a questi ultimi due. <color=#FFFEC1>Livello tecnologico</color> determina quanto saranno pericolose le loro truppe se decidiamo di combatterle, mentre <color=#FFFEC1>Potenza</color> ci dice quanti nemici possiamo aspettarci.<br><br>Questa schermata mostra anche tutti i contratti che la fazione offre alle PMC, insieme a tutti i contratti che prendono di mira quella fazione.<br><br>I pulsanti in fondo allo schermo ti permettono di saperne di più sulla fazione, vedere dove potrebbe essere diretto il suo sviluppo tecnologico e rivedere le informazioni che abbiamo raccolto durante le operazioni contro di essa. E se vuoi che le notizie su una particolare fazione risaltino con un colore diverso, fai clic sull'icona della campana sul ritratto del suo leader.<br><br>Un altro pulsante che vale la pena controllare è "Dati". Apre un elenco di tutti i tipi di unità nemiche che abbiamo identificato che combattono per la fazione selezionata. Puoi esaminarle tutte in dettaglio.<br><br>E un ultimo avvertimento, capo. Durante il ripristino del firmware del Magnum, i grafici delle materie prime in borsa saranno completamente inaffidabili. Si tratta comunque di un problema temporaneo. Tutto dovrebbe tornare alla normalità entro un mese al massimo.
+tutorial.starmap.dialog	Ecco la mappa del <color=#FFFEC1>Sistema Solare</color>, Capo. Tutti i pianeti e le loro lune sono elencati a sinistra. Seleziona un corpo celeste qualsiasi per visualizzare le stazioni che vi si trovano e le missioni disponibili. Il Magnum calcolerà anche il tempo di viaggio dalla nostra posizione attuale.<br><br><color=#FFFEC1>Le stazioni</color> sono i centri nevralgici della civiltà nel Sistema Solare. Qui vivono persone, operano aziende e si producono e vendono merci. Le stazioni commerciano tra loro e noi possiamo partecipare a questo commercio, a patto che la nostra reputazione con la fazione che controlla una determinata stazione sia sufficientemente buona. Migliore è il nostro rapporto, più favorevoli saranno i prezzi. In effetti, si può ricavare un bel profitto dal commercio interplanetario, una volta che si impara a gestire un'economia anarchica-capitalista. Ma non dimentichiamoci, Capo: siamo una Compagnia Commerciale Privata. Il nostro pane quotidiano è la guerra, non il commercio.<br><br>Ora, la parte più importante: anche con un motore cubico, viaggiare tra i corpi celesti richiede una quantità di tempo considerevole. E mentre siamo in transito, la vita nel Sistema Solare non si ferma. Le corporazioni fanno guerra, conquistano o perdono stazioni, sviluppano le loro tecnologie e rafforzano la loro potenza militare. Quando arriveremo, la situazione potrebbe cambiare drasticamente.<br><br>Per aiutarvi a tenerne conto, i nostri analisti calcolano di quanto potrebbe aumentare il <color=#FFFEC1>livello tecnologico medio</color> durante il viaggio. Questa previsione appare ogni volta che selezionate un corpo celeste. Sebbene sia solo una stima approssimativa, dovrebbe darvi un'idea migliore di cosa aspettarvi all'arrivo.
+ui.dialog.spacemodetutorial_barter_start	Capo, non abbiamo trovato una <color=#FFFEC1>Saldatrice</color> a <color=#FFFEC1>Rogue City</color>. Non possiamo riparare la Magnum senza una.<br><br>Abbiamo comunque abbastanza bottino per scambiarne una con una corporazione. Ci sono dei set di abiti da lavoro nella stiva. Li useremo per barattare.<br><br>Scegli <color=#FFFEC1>Charon DocBay</color> o <color=#FFFEC1>Canaan Terminal</color>. Le corporazioni che possiedono queste stazioni sono disposte a commerciare con noi.
+ui.dialog.spacemodetutorial_barter_trade_peaceful	Siamo atterrati, capo. Faresti meglio ad assicurarti che il tuo clone non stia puntando una pistola contro nessuno: le guardie qui sono piuttosto nervose.<br><br>Dato che qui non dobbiamo preoccuparci di difesa o manovre evasive, l'intero inventario della Magnum è accessibile interagendo con la navetta. Prendi gli oggetti che sei disposto a cedere, portali nell'area di stoccaggio delle casse (quella è la zona di scambio designata), depositali e premi <color=#FFFEC1>"Vendi".</color> In cambio, la corporazione ti concederà un po' di "dignitas", la nostra valuta commerciale.<br><br>Successivamente, passa alla seconda scheda in alto: è l'inventario della stazione. Trova la saldatrice, clicca sul pulsante alla sua destra per selezionarne una da acquistare e poi premi "Acquista". Fatto ciò, dovrai caricare la saldatrice sulla navetta.<br><br>Dato che il nostro lavoro è illegale, dimentica il commercio normale e legale. Tutto dipende dalla tua reputazione: migliore è il tuo rapporto con una fazione, più favorevoli saranno le condizioni di scambio. Se la tua reputazione scende in territorio negativo, non aspettarti scambi significativi: la fazione ti offrirà solo scambi casuali e imprevedibili.
+gamekey.TransferToStation.desc	Trasferire le merci alla stazione
+tooltip.CobraThrowBreakOnAttack	Il tuo attacco pone fine all'invisibilità
+tooltip.CobraThrowBreakOnProximity	La presenza di un nemico nelle vicinanze interrompe l'invisibilità.
+item.miner_chem_shirt_1.name	Perfetto
+item.miner_chem_shirt_1.shortdesc	Indumento sintetico da minatore
+item.miner_chem_pants_1.name	Perfetto
+item.miner_chem_pants_1.shortdesc	Pantaloni sintetici da minatore
+item.laborer_exoskeleton_pants_1.name	Exosuite
+item.laborer_exoskeleton_pants_1.shortdesc	Pantaloni da tuta spaziale industriale
+item.laborer_exoskeleton_boots_1.name	Exosuite
+item.laborer_exoskeleton_boots_1.shortdesc	Stivali da tuta spaziale industriale
+item.miner_exoskeleton_pants_1.name	Frantumatore di pietre
+item.miner_exoskeleton_pants_1.shortdesc	Pantaloni da tuta spaziale industriale
+item.miner_exoskeleton_boots_1.name	Frantumatore di pietre
+item.miner_exoskeleton_boots_1.shortdesc	Stivali da tuta spaziale industriale
+ui.label.switch_mission	Cambiare la missione della storia
+ui.settings.help.faq_inventory_shortcuts	<color=#FFFEC0>Shift e Ctrl nell'inventario</color><br>Spostando un oggetto tenendo premuto Shift, verranno spostati tutti gli oggetti di quel tipo. Se si fa clic con il pulsante sinistro del mouse su un oggetto tenendo premuto Ctrl, questo verrà spostato nell'inventario o prelevato da esso. Nelle impostazioni è presente un'opzione che consente di spostare gli oggetti tenendo premuto Ctrl semplicemente posizionando il cursore del mouse su di essi.<br><br>
+ui.settings.help.faq_throwing_mouse	<color=#FFFEC0>Lancio dell'arma</color><br>Se premi il tasto sinistro del mouse su un nemico a distanza tenendo premuto Maiusc e con un'arma da mischia equipaggiata, il clone lancerà l'arma contro il bersaglio. La gittata massima di tale lancio è indicata nella descrizione dell'arma.<br><br>
+ui.settings.help.faq_throwing_kb_controller	<color=#FFFEC0>Lancio delle armi</color><br>Per lanciare un'arma da mischia equipaggiata, attiva la modalità di mira, seleziona il bersaglio e premi il pulsante di attacco. La gittata massima di un lancio di questo tipo è indicata nella descrizione dell'arma.<br><br>
+gamekey.Inspect_SwitchPage.desc	Cambia pagina (Ispeziona)
+bramfatura.Duggur_Reload.name	Duggur
+bramfatura.ShatterEmer.name	Gannix
+gamekey.LeaveStation.desc	Fine della visita pacifica
